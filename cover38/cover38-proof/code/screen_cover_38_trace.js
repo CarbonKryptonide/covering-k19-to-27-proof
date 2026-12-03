@@ -1,0 +1,321 @@
+"use strict";
+const group4cache=new Map();
+function group4(d){
+ const key=d.join(','); if(group4cache.has(key))return group4cache.get(key);
+ const patterns=[[0,1],[0,2],[0,3],[1,2],[1,3],[2,3]];
+ const f=(col)=>{
+  const e=col.reduce((a,b)=>a+b,0)-36, results=new Map();
+  if(e<0||e>4||col.some(x=>x<0||x>18))return results;
+  for(let quad=0;2*quad<=e;quad++){
+   const num=e-2*quad;
+   for(let u0=0;u0<=num;u0++)for(let u1=0;u1+u0<=num;u1++)for(let u2=0;u2+u1+u0<=num;u2++){
+    const t=[u0,u1,u2,num-u0-u1-u2];
+    const y=col.map((x,j)=>x-quad-num+t[j]);
+    if(y.some(x=>x<0))continue;
+    const n=18-quad-num;
+    for(let a=0;a<=Math.min(y[0],y[1]);a++)for(let b=0;b<=Math.min(y[0]-a,y[2]);b++){
+     const c=y[0]-a-b, d=n-y[3]-a-b, f=y[1]-a-d, g=y[2]-b-d;
+     if(Math.min(c,d,f,g)<0||c+f+g!==y[3])continue;
+     const C=[a,b,c,d,f,g];
+     const mask=C.reduce((x,s,j)=>x|(s>0?1<<j:0),0);
+     let v=results.get(mask);if(!v){v=Array(16).fill(0);results.set(mask,v);}
+     C.forEach((n,j)=>{const m=(1<<patterns[j][0])|(1<<patterns[j][1]);v[m]=Math.max(v[m],n);});
+     t.forEach((n,j)=>{v[15^(1<<j)]=Math.max(v[15^(1<<j)],n);});
+     v[15]=Math.max(v[15],quad);
+    }
+   }
+  }
+  return results;
+ };
+ const A=f(d.map(x=>9-x)), B=f(d.map(x=>10+x));
+ const ca=Array(16).fill(0),cb=Array(16).fill(0);
+ let ok=false;
+ for(const [a,x] of A)for(const [b,y] of B){
+  const bc=[0,1,2,3,4,5].reduce((n,j)=>n|((b&(1<<j))?1<<(5-j):0),0);
+  if(a&bc)continue;
+  ok=true;
+  for(let j=0;j<16;j++){ca[j]=Math.max(ca[j],x[j]);cb[j]=Math.max(cb[j],y[j]);}
+ }
+ const z=ok?[ca,cb]:null;group4cache.set(key,z);return z;
+}
+
+function screen(p,q,s){
+ const r=p+q, n=11-r, d=Array(11).fill(0), all=(1<<11)-1;
+ const P=(1<<p)-1,Q=((1<<q)-1)<<p;
+ const w=new Uint8Array(2048); for(let m=1;m<=all;m++)w[m]=w[m>>1]+(m&1);
+ const slots=Array.from({length:s},(_,i)=>(1<<i)|(1<<(p+i)));
+ const masks=[];
+ for(let m=1;m<=all;m++){
+   if(w[m]!==5 || w[m&P]<2 || w[m&Q]<2) continue;
+   const intersections=slots.map(x=>w[m&x]);
+   if(intersections.includes(0)||intersections.filter(x=>x===2).length>1)continue;
+   const matched=intersections.indexOf(2);
+   const cap=matched===-1 ? 2-(w[m&P]-2)-(w[m&Q]-2) : 1;
+   masks.push({m,matched,counts:Array.from({length:11},(_,j)=>j).filter(j=>m&(1<<j)), cap, pq:w[m&(P|Q)]});
+ }
+ const groups=[Array.from({length:p-s},(_,i)=>s+i),Array.from({length:q-s},(_,i)=>p+s+i),Array.from({length:n},(_,i)=>r+i)];
+ let profiles=0,survivors=0,max=0;
+ const examples=[];
+ 
+ function feasible(netSide,minimum,pool,slack){
+   if(minimum<=0)return true;
+   const traces=d.map((h,i)=>netSide?10+h:10-h-Number(i<r));
+   const capacities=traces.map((a,i)=>(i<r?19:20)-a);
+   const unmatched=Math.max(0,minimum-s);
+   const extraP=Math.max(0,capacities.slice(0,p).reduce((a,b)=>a+b,0)-p*(18-unmatched)-2*unmatched);
+   const extraQ=Math.max(0,capacities.slice(p,r).reduce((a,b)=>a+b,0)-q*(18-unmatched)-2*unmatched);
+   if(unmatched+Math.ceil((extraP+extraQ)/3)>22)return false;
+   let nodes=0;
+   const exhaust=(candidates,used,left,pBudget,qBudget,mateMask,crossLeft)=>{
+     if(++nodes>1000)return true;
+     if(left<=0)return capacities.every(v=>v<=18-minimum);
+     if(capacities.some(v=>v>left+18-minimum))return false;
+     for(let j=0;j<11;j++)if(capacities[j]>18-minimum+candidates.reduce((n,z)=>n+((z.m&(1<<j))?z.cap:0),0))return false;
+     if(candidates.reduce((a,z)=>a+z.cap,0)<left)return false;
+     for(let i=0;i<candidates.length;i++){
+       const z=candidates[i], extraP=w[z.m&P]-2, extraQ=w[z.m&Q]-2;
+       const bit=z.matched<0?0:1<<z.matched;
+       const cross=z.counts.reduce((a,j)=>a+traces[j],0)-(bit?53:54);
+       if(extraP>pBudget||extraQ>qBudget||(bit&mateMask))continue;
+       const ex=used.map(v=>w[v.row.m&z.m]-2);
+       const cost=ex.reduce((a,e,j)=>a+e*used[j].copies,0);
+       const budget=3+Number(bit!==0)-extraP-extraQ;
+       if(cost>budget)continue;
+       const remaining=candidates.slice(i+1).filter(v=>{
+         const both=v.m&z.m;
+         if(w[both]<2||v.matched===z.matched&&v.matched!==-1)return false;
+         let hits=0;
+         for(const j of z.counts)if((1<<j)&both)hits+=traces[j];
+         return hits>=18;
+       });
+       for(let copies=1;copies<=Math.min(z.cap,left);copies++){
+         if(copies*cross>crossLeft||cost+3*(copies-1)>budget||copies*extraP>pBudget||copies*extraQ>qBudget||
+           z.counts.some(j=>capacities[j]<copies)||ex.some((e,j)=>e*copies>used[j].left))continue;
+         for(const j of z.counts)capacities[j]-=copies;
+         const ok=exhaust(remaining,[...used.map((v,j)=>({...v,left:v.left-copies*ex[j]})),
+           {row:z,copies,left:budget-cost-3*(copies-1)}],left-copies,pBudget-copies*extraP,qBudget-copies*extraQ,mateMask|bit,crossLeft-copies*cross);
+         for(const j of z.counts)capacities[j]+=copies;
+         if(ok)return true;
+       }
+     }
+     return false;
+   };
+   return exhaust(pool,[],minimum,p===4?4:19*(p+2)-110,q===4?4:19*(q+2)-110,0,slack);
+ }
+
+ function test(H,slack){
+   if(2*H< -r)return;
+   profiles++;
+   if(p===4&&!group4(d.slice(0,4))||q===4&&!group4(d.slice(p,r)))return;
+   let a=0,b=0, ax=0,by=0; const poolA=[],poolB=[];
+   for(const z of masks){
+     const c=z.counts;
+     const net=d[c[0]]+d[c[1]]+d[c[2]]+d[c[3]]+d[c[4]];
+     const left=-net-z.pq;
+     const goal=z.matched===-1?4:3; const Popp=c.reduce((n,j)=>n+((P&(1<<j))?10+d[j]:0),0),Qopp=c.reduce((n,j)=>n+((Q&(1<<j))?10+d[j]:0),0); const Pback=19*w[z.m&P]-Popp,Qback=19*w[z.m&Q]-Qopp;
+     if(net>=goal&&net-goal<=slack&&Popp>=18&&Qopp>=18){poolA.push(z);if(z.matched<0)a+=z.cap;else ax|=1<<z.matched;}
+     if(left>=goal&&left-goal<=slack&&Pback>=18&&Qback>=18){poolB.push(z);if(z.matched<0)b+=z.cap;else by|=1<<z.matched;}
+   }
+   a+=w[ax]; b+=w[by];
+   if(a<r+H-2||b<-2-H) return;
+   max=Math.max(max,a+b);
+   if(a+b>=6-Number(p===4)-Number(q===4)){
+     if(!feasible(true,r+H-2,poolA,slack)||!feasible(false,-2-H,poolB,slack))return;
+     survivors++;
+     if(examples.length<100000) examples.push({a,b,H,d:[...d]});
+   }
+ }
+ function unpaired(g,i,lo,budget,H){
+   if(g===3){test(H,budget);return;}
+   if(i===groups[g].length){unpaired(g+1,0,-8,budget,H);return;}
+   for(let a=lo;a<=8;a++){
+     const cost=a*a+(g===2?0:a);
+     if(cost>budget)continue;
+     d[groups[g][i]]=a;unpaired(g,i+1,a,budget-cost,H+a);
+   }
+ }
+ function paired(i,lo,budget,H){
+   if(i===s){unpaired(0,0,-8,budget,H);return;}
+   for(let a=lo;a<=8;a++){
+     const b=-1-a,cost=a*a+a+b*b+b;
+     if(cost>budget)continue;
+     d[i]=a;d[p+i]=b;paired(i+1,a,budget-cost,H-1);
+   }
+ }
+ paired(0,-8,128-10*r+s,0);
+ return {p,q,s,profiles,survivors,max,examples};
+}
+
+function exact(raw){
+function maximize(A,b,c){
+ const eps=1e-8,m=b.length,n=c.length;
+ const T=Array.from({length:m+2},()=>new Float64Array(n+2)), B=Array(m), N=Array(n+1);
+ for(let i=0;i<m;i++){
+  for(let j=0;j<n;j++)T[i][j]=A[i][j];
+  B[i]=n+i;T[i][n]=-1;T[i][n+1]=b[i];
+ }
+ for(let j=0;j<n;j++){N[j]=j;T[m][j]=-c[j];}
+ N[n]=-1;T[m+1][n]=1;
+ function pivot(r,s){
+  const inv=1/T[r][s];
+  for(let i=0;i<m+2;i++)if(i!==r&&Math.abs(T[i][s])>eps){
+   const a=T[i][s]*inv;
+   for(let j=0;j<n+2;j++)if(j!==s)T[i][j]-=T[r][j]*a;
+   T[i][s]=-a;
+  }
+  for(let j=0;j<n+2;j++)if(j!==s)T[r][j]*=inv;
+  T[r][s]=inv;
+  [B[r],N[s]]=[N[s],B[r]];
+ }
+ function run(phase){
+  const x=phase===1?m+1:m;
+  for(let z=0;z<1200;z++){
+   let s=-1,r=-1;
+   for(let j=0;j<=n;j++)if((phase===1||N[j]>=0)&&
+    (s<0||T[x][j]<T[x][s]-eps||Math.abs(T[x][j]-T[x][s])<=eps&&N[j]<N[s]))s=j;
+   if(T[x][s]>=-eps)return 1;
+   for(let i=0;i<m;i++)if(T[i][s]>eps){
+    if(r<0)r=i;else{
+     const a=T[i][n+1]/T[i][s],b=T[r][n+1]/T[r][s];
+     if(a<b-eps||Math.abs(a-b)<=eps&&B[i]<B[r])r=i;
+    }
+   }
+   if(r<0)return 0;
+   pivot(r,s);
+  }
+  throw Error("iteration cap");
+ }
+ let r=0;for(let i=1;i<m;i++)if(T[i][n+1]<T[r][n+1])r=i;
+ if(T[r][n+1]<-eps){
+  pivot(r,n);
+  if(!run(1)||Math.abs(T[m+1][n+1])>eps){
+   const dual=Array.from({length:m},()=>0);
+   for(let j=0;j<=n;j++)if(N[j]>=n)dual[N[j]-n]=T[m+1][j];
+   return {dual,art:T[m+1][n+1]};
+  }
+  const idx=B.indexOf(-1);
+  if(idx>=0){
+   let j=0;for(let k=1;k<=n;k++)if(T[idx][k]<T[idx][j]-eps)j=k;
+   if(Math.abs(T[idx][j])>eps)pivot(idx,j);
+  }
+ }
+ if(!run(2))return Infinity;
+ const solution=Array(n).fill(0);
+ for(let i=0;i<m;i++)if(B[i]<n)solution[B[i]]=T[i][n+1];
+ return {value:T[m][n+1],solution};
+}
+const W=Array.from({length:2048},(_,i)=>i.toString(2).replace(/0/g,'').length);
+const p=raw.p,q=raw.q,r=p+q,s=raw.s;
+const from=Number(process.argv[3]??0),to=Number(process.argv[4]??raw.examples.length);
+if(!Number.isInteger(from)||!Number.isInteger(to)||from<0||to<=from||to>raw.examples.length||
+   raw.examples.length!==raw.survivors) throw Error("Bad trace slice");
+const NMAX=50000;
+let report={done:0,nodes:0,cert:0,unfinished:0,found:0,excluded:0,badCert:0};
+const pm=(1<<p)-1,qm=((1<<q)-1)<<p;
+function search(z){
+ const d=z.d, Y=d.map(x=>10+x), X=d.map((x,j)=>10-x-Number(j<r));
+ const slack=128-10*r+s-d.reduce((a,x,j)=>a+x*x+(j<r?x:0),0);
+ const group=[p===4?group4(d.slice(0,4)):null,q===4?group4(d.slice(p,r)):null];
+ const caps=[18,18,...X,...Y,...Array(2*s).fill(1)];
+ const data=[];
+ for(let t=0;t<2;t++)for(let m=0;m<2048;m++){
+  if(W[m]<5||W[m&pm]<2||W[m&qm]<2)continue;
+  const share=Array.from({length:s},(_,i)=>W[m&((1<<i)|(1<<(p+i)))]);
+  if(share.includes(0)||share.filter(x=>x===2).length>1)continue;
+  const mate=share.indexOf(2),D=W[m]+1;
+  const trace=t===0?Y:X;
+  let x=0,a=0,b=0;
+  for(let j=0;j<11;j++)if(m&(1<<j)){x+=trace[j];if(j<p)a+=trace[j];else if(j<r)b+=trace[j];}
+  const goal=mate<0?54:53;
+  if(a<18||b<18||x<goal||x>goal+slack)continue;
+  const bound=Math.min(mate<0?1+Math.floor((19*D-111)/(D-3)):1,group[0]?group[0][t][m&pm]:100,group[1]?group[1][t][(m&qm)>>p]:100);
+  if(bound<1)continue;
+  data.push({m,t,mate,D,bound});
+ }
+ const link=(a,b)=>{
+  const v=a.m&b.m;
+  const weighted=trace=>trace.reduce((z,t,j)=>z+(v&(1<<j)?t:0),0);
+  if(a.t===b.t)return W[v]>=2&&weighted(a.t===0?Y:X)>=18;
+  if(!(v&pm)||!(v&qm))return false;
+  if(weighted(X)-W[v]<17||weighted(Y)-W[v]<17)return false;
+  if(a.mate>=0&&a.mate===b.mate)return W[v]===2;
+  return W[v]>=3;
+ };
+ const trip=(a,b,c)=>a.t===b.t&&b.t===c.t||Boolean(a.m&b.m&c.m);
+ const C=data.map(({t,m,mate})=>[Number(!t),t,...[0,1].flatMap(u=>d.map((_,j)=>Number(u===t&&Boolean(m&(1<<j))))),...[0,1].flatMap(u=>Array.from({length:s},(_,j)=>Number(u===t&&mate===j)))]);
+ const pair=data.map(a=>data.map(b=>link(a,b)));
+ const loNeeded=6-Number(p===4)-Number(q===4);
+ let nodes=0;
+ function dfs(P,B,U){
+  report.nodes++;nodes++;if(nodes>NMAX)return null;
+  const op=[...B.keys()];
+  const b=caps.map((v,j)=>v-op.reduce((a,i)=>a+C[i][j]*B.get(i),0));
+  if(b.some(n=>n<0))return false;
+  const lows=op.reduce((a,i)=>a+(data[i].D===6?B.get(i):0),0);
+  if(lows<loNeeded&&!P.some(i=>data[i].D===6))return false;
+  if(P.length===0)return b.every(n=>n===0)?[...B]:false;
+  const R=b.map((_,j)=>P.map(i=>C[i][j]));
+  const A=[...R,...R.map(r=>r.map(x=>-x))], rhs=[...b,...b.map(x=>-x)];
+  if(lows<loNeeded){A.push(P.map(i=>data[i].D===6?-1:0));rhs.push(lows-loNeeded);}
+  for(const [i,u] of U){
+   const j=P.indexOf(i);if(j<0)continue;
+   A.push(P.map((_,k)=>Number(k===j)));rhs.push(u-(B.get(i)??0));
+  }
+  const t=maximize(A,rhs,P.map(i=>Number(data[i].D===6)));
+  if(t.dual){
+   for(let d=1;d<=20000;d++){
+    const z=t.dual.map(x=>Math.round(x*d));
+    if(z.some((v,j)=>v<0||!Number.isSafeInteger(v)))continue;
+    const y=z.map(BigInt);
+    if(y.reduce((a,x,j)=>a+x*BigInt(rhs[j]),0n)>=0n)continue;
+    if(P.every((_,j)=>y.reduce((a,x,k)=>a+x*BigInt(A[k][j]),0n)>=0n)){report.cert++;return false;}
+   }
+   report.badCert++;return null;
+  }
+  if(!t.solution)return null;
+  const T=new Map(B);t.solution.forEach((n,j)=>{const i=P[j];if(n>1e-7)T.set(i,n+(B.get(i)??0));});
+  const ids=[...T.keys()];let next,score=-1;
+  const focus=L=>{
+   const o=L.filter(i=>!B.has(i)).sort((a,b)=>T.get(b)-T.get(a));if(!o.length)throw Error('mandatory conflict');
+   const v=L.reduce((a,i)=>a+Math.min(6,T.get(i)),0)+4*(3-L.length)+3*(L.length-o.length);
+   if(v>score){score=v;next=o[0];}
+  };
+  for(let a=0;a<ids.length;a++)for(let b=a+1;b<ids.length;b++){
+   const i=ids[a],j=ids[b];if(!pair[i][j]){focus([i,j]);continue;}
+   for(let c=b+1;c<ids.length;c++){const k=ids[c];if(!trip(data[i],data[j],data[k]))focus([i,j,k]);}
+  }
+  if(next!==undefined){
+   const S=new Map(B);S.set(next,1);
+   const include=dfs(P.filter(i=>pair[i][next]&&op.every(j=>trip(data[i],data[j],data[next]))&&(U.get(i)??data[i].bound)>(S.get(i)??0)),S,U);
+   if(Array.isArray(include))return include;
+   const omit=dfs(P.filter(i=>i!==next),B,U);
+   if(Array.isArray(omit))return omit;
+   return include===false&&omit===false?false:null;
+  }
+  for(const i of ids)if(T.get(i)>data[i].bound+1e-6){const u=new Map(U);u.set(i,data[i].bound);return dfs(P,B,u);}
+  const frac=ids.find(i=>Math.abs(T.get(i)-Math.round(T.get(i)))>1e-6);
+  if(frac!==undefined){
+   const k=Math.floor(T.get(frac)),s=new Map(B),u=new Map(U);s.set(frac,k+1);u.set(frac,k);
+   const a=dfs(P.filter(i=>i!==frac||(U.get(i)??data[i].bound)>k+1),s,U);if(Array.isArray(a))return a;
+   const b=dfs(P.filter(i=>i!==frac||k>(B.get(i)??0)),B,u);if(Array.isArray(b))return b;
+   return a===false&&b===false?false:null;
+  }
+  return [...T].map(([i,n])=>({...data[i],n}));
+ }
+ return dfs(data.map((_,i)=>i),new Map,new Map);
+}
+for(let i=from;i<to;i++){const out=search(raw.examples[i]);report.done++;if(out===null)report.unfinished++;else if(out===false)report.excluded++;else {report.found++;console.log(JSON.stringify({i,out}));}}
+return {from,to,...report};
+
+}
+if(process.argv[2]==="exact"){
+ const raw=JSON.parse(require("node:fs").readFileSync(process.argv[5],"utf8"));
+ const result=exact(raw);
+ console.log(JSON.stringify(result));
+ if(result.excluded!==result.to-result.from||result.done!==result.excluded||
+    result.found||result.unfinished||result.badCert)process.exitCode=1;
+}else{
+ const [p,q,s]=process.argv.slice(2).map(Number),raw=screen(p,q,s);
+ if(raw.examples.length!==raw.survivors)throw Error("Truncated inventory");
+ console.log(JSON.stringify(raw));
+}

@@ -1,0 +1,39 @@
+# Nonsaturated 13-block case for C(46,24,3)
+
+These arguments exclude low coranks one, two, three and eight. At corank four the regular high points must have a common block. Coranks four with that common block and five through seven still need checks.
+
+## Setup and the geometry of regular high supports
+
+Assume 13 actual 24-point blocks cover all triples of 46 points and every pair occurs at least three times. Write ℓ=10+η for the degree-six points and η for total high degree above seven. Let u be 13 minus the rank of the low incidence matrix. Let p count low points with positive excess against the high points. Gardiner's centered Gram calculation gives p+2u+η≤16, u≥1, and |F|≥6u−12+η for the set F of degree-seven points meeting every low point exactly three times. The high degree-seven count is at least 36−2η. A degree-seven support class has at most seven points, since a representative has total pair excess 26, and each other copy costs four.
+
+Write E for the weighted low-low excess graph with zero diagonal. The centered Gram of the low rows is 3I+E+(3/13)J. The signless kernel identity from Gardiner counts exactly ℓ−(13−u) zero-deficit connected bipartite components, each with equal numbers of vertices in its two parts and every vertex weighted degree three. A two-point component is a twin pair. Selecting one representative of every twin removes one duplicate row. In any larger component, remove one row to obtain independent rows since its unique relation has coefficient +1 or −1 at every vertex. Independent selected rows have an uncentered-excess matrix A=3I+E' positive definite. If y₀ is the vector with every entry −3/13, a regular high row has projection squared norm y₀ᵀ(A+(3/13)J)⁻¹y₀<3/13 by the rank-one inverse formula. The affine fibre of its actual degree-seven supports has dimension u−1 and closest point to the origin of squared norm strictly below 4, adding the constant-vector contribution 49/13.
+
+Two distinct degree-seven binary supports meeting in at least three have midpoint norm squared at least five. The midpoint is closest to zero in their affine line because the supports have equal norm. This gives at most one support at u=2. At u=3, three affinely independent binary rows form a non-obtuse triangle, because the coordinate contributions to each vertex's angle dot product are nonnegative. Their circumcenter lies in their convex hull and is the closest point to zero in their affine plane. For convex coefficients λ_i its squared norm is at least 3+4Σλ_i²≥13/3, so three independent regular high rows are impossible. A line in the binary cube has at most two members, hence F has at most two support classes. At u=4 the earlier four-column norm argument in ./covering-48-corank-four.md remains valid and forces a common block.
+
+## Corank one
+
+The regular high fibre is a point of squared norm below four, whereas a degree-seven binary support has norm squared seven. Hence F is empty. Rank twelve forces η≥2. Every degree-seven high then costs at least one unit of low-to-high excess, so 36−2η≤3p≤42−3η and η≤6. The ordered low-low excess is at most 5η−6. The η−2 zero-deficit components contribute at least 6(η−2) to this ordered total. Therefore all are twins, since a larger component adds at least six whereas the slack is 6−η≤4. After taking one representative per twin, the remaining low excess graph has at most two weighted edges in total. Hence A≥I by diagonal dominance. Any degree-seven point with precisely one excess unit against lows has centered dot vector y=y₀+e_i, and yᵀ(A+(3/13)J)⁻¹y≤||y||²=12·9/169−6/13+1<42/13. The centered low rows span the sum-zero hyperplane, so its true centered norm is 42/13. No such unit-excess point exists. The high points would consequently require at least 2(36−2η)>42−3η excess units for 2≤η≤6, a contradiction.
+
+## Corank two
+
+Rank eleven forces η≥1. There is one regular support with g between η and seven. The ordered low-low excess is at most 5η−6+g. The η−1 kernel components contribute at least 6(η−1). The resulting slack g−η is at most six. Equality at six requires η=1 and hence there are no components. All kernel components are therefore twins. After removing a copy of each twin, the graph among the eleven selected rows has at most three weighted excess units, with no weight-three edge since that would be a twin pair. Up to relabeling there are twelve profiles, listed in the replay. A unit-excess high has at most one excess with the selected rows and in fact exactly one, since a twin pair cannot carry a single unit in the full low set. Two high rows have collinear orthogonal residuals in the sum-zero space. Their two-by-two Gram determinant must vanish. The replay finds no integer pair intersection in 3–6 between the regular row and a unit-excess row. But at least 2(36−2η−g)−3p≥36−η−2g≥15 such points are required. Contradiction.
+
+## Corank three
+
+There are one or two regular support classes, with total g≥6+η. Two size-seven classes would have to intersect in exactly three blocks because each copy has only two units of outgoing excess. Their union across those three blocks would then have size at most 72−2·14=44, although the blocks must cover all 46 points by triple coverage of the fixed pair. Thus g≤13 and η≤7. The ordered low-low excess is at most 5η−6+g. The η kernel components consume at least 6η, leaving slack g−6−η≤7. With one regular support, g≤7, so the slack is at most one, all components are twins, and the selected low rows have no nonzero excess edges. With two supports, if all components are twins the selected graph has at most three weighted edges. A larger component could occur only at η=1, g=13. In that boundary case it has four vertices, consumes the full slack of six, and has alternating edge weights one and two on its cycle. Removing one row leaves two adjacent edges of weights one and two, already one of the profiles in the replay. In any case at least 2(36−2η−g)−3p≥42−η−2g≥9 unit-excess degree-seven points are necessary.
+
+The residual orthogonal space has dimension two. With one regular support the three-by-three residual Gram of that row and any two distinct unit-excess supports must have determinant zero. The replay finds no such triple, even allowing both unit supports to use the same excess coordinate. A single degree-seven support class cannot contain more than seven points. With two regular supports, the same determinant for both regular rows and a unit-excess row allows only intersections (4,6,6). Each unit-excess point would then cost three excess units against any regular point. Nine such points exceed the total budget 26 of any regular point. This excludes both cases.
+
+## Corank eight
+
+The rank bound gives η=p=0, ℓ=10, and rank five, so the five zero-deficit components are all twins. Each has a degree-six support meeting the other four in precisely three. All 36 high points are regular with degree seven, hence at least six distinct supports and at least one high in every block. The adapted high-mask enumeration chooses the five low supports up to permutations of labels not already distinguished by the previous support choices. It then enumerates all distinct compatible high supports and positive class multiplicities of at most seven. It checks each block's exact capacity after the ten lows. The replay reports 239 low leaves, 6,201,695 high families, 525,033 exact capacity checks and no survivors.
+
+[Gardiner's rank and support bounds](https://github.com/renidrag/covering/blob/main/coverings/2k-minus-c-k-3/proof.md#76-the-nonsaturated-thirteen-block-case)
+
+## Replays in Node.js
+
+Each of these independent scripts prints its output. The projection scripts work with the Gram and dot products multiplied by 13. With D=det(G), the determinant of the bordered matrix is −D times the relevant inner product under G⁻¹. Multiplying each residual Gram entry by D gives integer arithmetic.
+
+### Corank two
+
+

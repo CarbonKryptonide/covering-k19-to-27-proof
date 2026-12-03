@@ -1,0 +1,62 @@
+{
+  "time": "2026-12-02T18:43:27+00:00",
+  "exit": 0,
+  "cases": [
+    {
+      "file": "residual-marginals.js",
+      "raw": 18798,
+      "original": {
+        "ok": false,
+        "exactRows": 13,
+        "retained": false
+      },
+      "repaired": {
+        "ok": true,
+        "exactRows": 13,
+        "retained": true
+      }
+    },
+    {
+      "file": "two-pair-44-initial.js",
+      "raw": 1304,
+      "original": {
+        "ok": false,
+        "exactRows": 14,
+        "retained": false
+      },
+      "repaired": {
+        "ok": true,
+        "exactRows": 14,
+        "retained": true
+      }
+    },
+    {
+      "file": "independent-raw45.js",
+      "raw": 77508,
+      "original": {
+        "ok": false,
+        "exactRows": 13,
+        "retained": false
+      },
+      "repaired": {
+        "ok": true,
+        "exactRows": 13,
+        "retained": true
+      }
+    },
+    {
+      "file": "joint-marginal-finish-sym.js",
+      "raw": 12913,
+      "original": {
+        "ok": false,
+        "exactRows": 14,
+        "retained": false
+      },
+      "repaired": {
+        "ok": true,
+        "exactRows": 14,
+        "retained": true
+      }
+    }
+  ]
+}

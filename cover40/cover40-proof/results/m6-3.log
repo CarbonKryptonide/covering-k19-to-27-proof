@@ -1,0 +1,13 @@
+{"u":6,"eta":3,"total":28,"retained":12}
+{"u":6,"eta":3,"twins":3,"shape":[],"m":[[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]],"f":15,"first":[63,455,729,874,948,1260,1393],"surplus":3,"leaves":2669,"candidates":190099,"coarse":107965,"profiles":670648,"survivors":0}
+{"u":6,"eta":3,"twins":3,"shape":[],"m":[[0,1,0,0],[1,0,0,0],[0,0,0,0],[0,0,0,0]],"f":17,"first":[63,455,729,874,1258,2458,4750],"surplus":3,"leaves":558,"candidates":524,"coarse":0,"profiles":0,"survivors":0}
+{"u":6,"eta":3,"twins":3,"shape":[],"m":[[0,2,0,0],[2,0,0,0],[0,0,0,0],[0,0,0,0]],"f":19,"first":[63,455,729,1258,2282,876,946],"surplus":3,"leaves":270,"candidates":1620,"coarse":103,"profiles":0,"survivors":0}
+{"u":6,"eta":3,"twins":3,"shape":[],"m":[[0,1,1,0],[1,0,0,0],[1,0,0,0],[0,0,0,0]],"f":19,"first":[63,455,729,874,1258,1803,2473],"surplus":3,"leaves":306,"candidates":1594,"coarse":0,"profiles":0,"survivors":0}
+{"u":6,"eta":3,"twins":3,"shape":[],"m":[[0,1,0,0],[1,0,0,0],[0,0,0,1],[0,0,1,0]],"f":19,"first":[63,455,729,3147,5197,3221,5267],"surplus":3,"leaves":3,"candidates":0,"coarse":0,"profiles":0,"survivors":0}
+{"u":6,"eta":3,"twins":3,"shape":[],"m":[[0,1,1,1],[1,0,0,0],[1,0,0,0],[1,0,0,0]],"f":21,"first":[63,455,729,874,884,1370,1635],"surplus":3,"leaves":576,"candidates":24,"coarse":8,"profiles":0,"survivors":0}
+{"u":6,"eta":3,"twins":3,"shape":[],"m":[[0,1,1,0],[1,0,0,1],[1,0,0,0],[0,1,0,0]],"f":21,"first":[63,455,1611,732,753,2701,4755],"surplus":3,"leaves":6,"candidates":0,"coarse":0,"profiles":0,"survivors":0}
+{"u":6,"eta":3,"twins":3,"shape":[],"m":[[0,2,1,0],[2,0,0,0],[1,0,0,1],[0,0,1,0]],"f":23,"first":[63,455,1611,2265,4313,2707,1685],"surplus":3,"leaves":6,"candidates":0,"coarse":0,"profiles":0,"survivors":0}
+{"u":6,"eta":3,"twins":3,"shape":[],"m":[[0,1,1,0],[1,0,0,1],[1,0,0,1],[0,1,1,0]],"f":23,"first":[63,455,729,874,884,1370,1393],"surplus":3,"leaves":1530,"candidates":72,"coarse":0,"profiles":0,"survivors":0}
+{"u":6,"eta":3,"twins":2,"shape":[[[0,0,0,1,1,1],[0,0,0,1,1,1],[0,0,0,1,1,1],[1,1,1,0,0,0],[1,1,1,0,0,0],[1,1,1,0,0,0]]],"m":[],"f":27,"first":[63,455,729,874,948,748,881,922],"surplus":3,"leaves":26,"candidates":484,"coarse":128,"profiles":38,"survivors":0}
+{"u":6,"eta":3,"twins":2,"shape":[[[0,0,0,0,1,2],[0,0,0,1,1,1],[0,0,0,2,1,0],[0,1,2,0,0,0],[1,1,1,0,0,0],[2,1,0,0,0,0]]],"m":[],"f":27,"first":[63,455,729,874,948,884,922,745],"surplus":3,"leaves":12,"candidates":0,"coarse":0,"profiles":0,"survivors":0}
+{"u":6,"eta":3,"twins":1,"shape":[[[0,0,1,2],[0,0,2,1],[1,2,0,0],[2,1,0,0]],[[0,0,1,2],[0,0,2,1],[1,2,0,0],[2,1,0,0]]],"m":[],"f":27,"first":[63,455,729,473,711,874,948,884,938],"surplus":3,"leaves":20,"candidates":0,"coarse":0,"profiles":0,"survivors":0}

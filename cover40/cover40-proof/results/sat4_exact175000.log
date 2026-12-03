@@ -1,0 +1,51 @@
+{
+  done: 1000,
+  nodes: 1504,
+  cert: 1252,
+  unfinished: 0,
+  found: 0,
+  excluded: 1000,
+  badCert: 0,
+  arcFiltered: 0
+}
+{
+  done: 2000,
+  nodes: 2634,
+  cert: 2317,
+  unfinished: 0,
+  found: 0,
+  excluded: 2000,
+  badCert: 0,
+  arcFiltered: 0
+}
+{
+  done: 3000,
+  nodes: 3908,
+  cert: 3454,
+  unfinished: 0,
+  found: 0,
+  excluded: 3000,
+  badCert: 0,
+  arcFiltered: 0
+}
+{
+  done: 4000,
+  nodes: 5084,
+  cert: 4542,
+  unfinished: 0,
+  found: 0,
+  excluded: 4000,
+  badCert: 0,
+  arcFiltered: 0
+}
+{
+  done: 5000,
+  nodes: 6084,
+  cert: 5542,
+  unfinished: 0,
+  found: 0,
+  excluded: 5000,
+  badCert: 0,
+  arcFiltered: 0
+}
+{"from":175000,"to":180378,"done":5378,"nodes":6462,"cert":5920,"unfinished":0,"found":0,"excluded":5378,"badCert":0,"arcFiltered":0}

@@ -1,0 +1,15 @@
+{ u: 8, eta: 3, total: 1, profiles: 1 }
+{
+  u: 8,
+  eta: 3,
+  twins: 5,
+  shape: [],
+  m: [],
+  floor: 27,
+  surplus: 3,
+  leaves: 218,
+  candidates: 6653404,
+  coarse: 1952774,
+  profiles: 27642964,
+  survivors: 0
+}

@@ -1,0 +1,3 @@
+{"u":5,"eta":7,"total":4,"retained":2}
+{"u":5,"eta":7,"twins":6,"shape":[],"m":[[0,0],[0,0]],"f":13,"first":[63,455,729,874,948,1260,1393,1434],"surplus":7,"leaves":111804,"candidates":1262940,"coarse":400020,"profiles":525840,"survivors":0}
+{"u":5,"eta":7,"twins":6,"shape":[],"m":[[0,2],[2,0]],"f":17,"first":[63,455,729,874,948,1260,2290,4338],"surplus":7,"leaves":2520,"candidates":12600,"coarse":60,"profiles":0,"survivors":0}

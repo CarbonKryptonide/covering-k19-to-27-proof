@@ -1,0 +1,12 @@
+# Nonsaturated corank ten at 38 points is excluded
+
+Corank ten forces η=0 and three twin pairs, with all 32 high points of degree seven and zero excess against the lows. This follows from the general count c=u+η−7 and spare 20−2u−η, in covering-38-low-coranks.md. Keep one row for each twin mask. The three retained masks have size six and pair intersection three. Their common size t is in {1,2,3} by triple coverage. The column groups indexed by their three incidence bits have counts [4−t,t,t,3−t,t,3−t,3−t,t]. These counts determine the three twin masks up to column relabeling.
+
+Every high mask has size seven, meets each retained low mask in exactly three, and intersects each pair of retained lows. The first column is low-free, so it contains a high point. Normalize that point within the eight incidence groups by using the lowest labels for each group, keeping the first column present. There are eight possible anchor masks for t=1, eight for t=2, and zero for t=3. In the last case one can also see the obstruction directly. Any high must use the common triple group. If it takes x of that group, it takes 3−x of each disjoint single-low group. Its weight seven then requires 2x−2 low-free columns, but there is only one. This forces x=1 and uses no low-free column.
+
+For each anchor, keep only high masks pair- and triple-compatible with it and the fixed lows. The exact capacity model uses all 13 block occupancies, total number of highs and the degree-seven mask cap six. For each class known to occur, impose its exact pair excess equation, with coefficient four against its own variable and coefficient |A∩B|−3 against another variable. The right side is 26. Also when a class is known to occur, pair-cover capacity bounds the size of any other coexisting high class via q(20−S)≥38−S. Linear infeasibility is accepted only if the proposed multiplier is checked with BigInt. Branches split an optional conflicting class on absence or positive multiplicity, or use the integer floor and ceiling around a proposed fractional multiplicity. Each branch preserves required pair and triple compatibility against already included classes. This is exhaustive.
+
+The t=1 replay visits 17,410 nodes and verifies 8,641 certificates. The t=2 replay visits 11,386 nodes and verifies 5,627 certificates. Neither leaves an unresolved case. This closes corank ten only.
+
+[Executable listing supplied in `code/`.]
+

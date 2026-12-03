@@ -1,0 +1,101 @@
+{
+  done: 1000,
+  nodes: 1330,
+  cert: 1165,
+  unfinished: 0,
+  found: 0,
+  excluded: 1000,
+  badCert: 0,
+  arcFiltered: 0
+}
+{
+  done: 2000,
+  nodes: 2540,
+  cert: 2270,
+  unfinished: 0,
+  found: 0,
+  excluded: 2000,
+  badCert: 0,
+  arcFiltered: 0
+}
+{
+  done: 3000,
+  nodes: 3540,
+  cert: 3270,
+  unfinished: 0,
+  found: 0,
+  excluded: 3000,
+  badCert: 0,
+  arcFiltered: 0
+}
+{
+  done: 4000,
+  nodes: 4646,
+  cert: 4323,
+  unfinished: 0,
+  found: 0,
+  excluded: 4000,
+  badCert: 0,
+  arcFiltered: 0
+}
+{
+  done: 5000,
+  nodes: 5828,
+  cert: 5414,
+  unfinished: 0,
+  found: 0,
+  excluded: 5000,
+  badCert: 0,
+  arcFiltered: 0
+}
+{
+  done: 6000,
+  nodes: 6994,
+  cert: 6497,
+  unfinished: 0,
+  found: 0,
+  excluded: 6000,
+  badCert: 0,
+  arcFiltered: 0
+}
+{
+  done: 7000,
+  nodes: 9446,
+  cert: 8223,
+  unfinished: 0,
+  found: 0,
+  excluded: 7000,
+  badCert: 0,
+  arcFiltered: 0
+}
+{
+  done: 8000,
+  nodes: 13448,
+  cert: 10724,
+  unfinished: 0,
+  found: 0,
+  excluded: 8000,
+  badCert: 0,
+  arcFiltered: 0
+}
+{
+  done: 9000,
+  nodes: 18004,
+  cert: 13502,
+  unfinished: 0,
+  found: 0,
+  excluded: 9000,
+  badCert: 0,
+  arcFiltered: 0
+}
+{
+  done: 10000,
+  nodes: 22046,
+  cert: 16023,
+  unfinished: 0,
+  found: 0,
+  excluded: 10000,
+  badCert: 0,
+  arcFiltered: 0
+}
+{"from":95000,"to":105000,"done":10000,"nodes":22046,"cert":16023,"unfinished":0,"found":0,"excluded":10000,"badCert":0,"arcFiltered":0}

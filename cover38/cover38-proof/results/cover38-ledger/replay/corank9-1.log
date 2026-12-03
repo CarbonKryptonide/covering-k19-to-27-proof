@@ -1,0 +1,8 @@
+{
+  i: 1,
+  p: [ 0, 1, 0 ],
+  lowProfiles: 14,
+  anchors: 64,
+  nodes: 1826,
+  cert: 945
+}

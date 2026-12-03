@@ -1,0 +1,310 @@
+{
+  "trace": {
+    "4-4-0": {
+      "covered": 3886,
+      "total": 3886,
+      "errors": [],
+      "nodes": 293350,
+      "cert": 139538,
+      "missing": 0
+    },
+    "4-4-1": {
+      "covered": 4758,
+      "total": 4758,
+      "errors": [],
+      "nodes": 24860,
+      "cert": 14593,
+      "missing": 0
+    },
+    "4-5-0": {
+      "covered": 44595,
+      "total": 44595,
+      "errors": [],
+      "nodes": 218847,
+      "cert": 127172,
+      "missing": 0
+    },
+    "4-5-1": {
+      "covered": 38472,
+      "total": 38472,
+      "errors": [],
+      "nodes": 48322,
+      "cert": 43325,
+      "missing": 0
+    },
+    "4-6-0": {
+      "covered": 3625,
+      "total": 3625,
+      "errors": [],
+      "nodes": 9094,
+      "cert": 4546,
+      "missing": 0
+    },
+    "4-6-1": {
+      "covered": 2564,
+      "total": 2564,
+      "errors": [],
+      "nodes": 3054,
+      "cert": 2762,
+      "missing": 0
+    },
+    "4-7-0": {
+      "covered": 12,
+      "total": 12,
+      "errors": [],
+      "nodes": 0,
+      "cert": 0,
+      "missing": 0
+    },
+    "4-7-1": {
+      "covered": 2,
+      "total": 2,
+      "errors": [],
+      "nodes": 2,
+      "cert": 2,
+      "missing": 0
+    },
+    "5-5-0": {
+      "covered": 33702,
+      "total": 33702,
+      "errors": [],
+      "nodes": 189554,
+      "cert": 108122,
+      "missing": 0
+    },
+    "5-5-1": {
+      "covered": 25275,
+      "total": 25275,
+      "errors": [],
+      "nodes": 25399,
+      "cert": 24558,
+      "missing": 0
+    },
+    "5-6-0": {
+      "covered": 507,
+      "total": 507,
+      "errors": [],
+      "nodes": 0,
+      "cert": 0,
+      "missing": 0
+    },
+    "5-6-1": {
+      "covered": 82,
+      "total": 82,
+      "errors": [],
+      "nodes": 82,
+      "cert": 82,
+      "missing": 0
+    },
+    "5-5-0-oneside": {
+      "covered": 33702,
+      "total": 33702,
+      "errors": [],
+      "nodes": 22140,
+      "cert": 14561,
+      "missing": 0
+    }
+  },
+  "nonsat": {
+    "5:10": {
+      "covered": 1,
+      "total": 1,
+      "errors": [],
+      "missing": []
+    },
+    "5:2": {
+      "covered": 244,
+      "total": 244,
+      "errors": [],
+      "missing": []
+    },
+    "5:3": {
+      "covered": 79,
+      "total": 79,
+      "errors": [],
+      "missing": []
+    },
+    "5:4": {
+      "covered": 32,
+      "total": 32,
+      "errors": [],
+      "missing": []
+    },
+    "5:5": {
+      "covered": 12,
+      "total": 12,
+      "errors": [],
+      "missing": []
+    },
+    "5:6": {
+      "covered": 7,
+      "total": 7,
+      "errors": [],
+      "missing": []
+    },
+    "5:7": {
+      "covered": 4,
+      "total": 4,
+      "errors": [],
+      "missing": []
+    },
+    "5:8": {
+      "covered": 3,
+      "total": 3,
+      "errors": [],
+      "missing": []
+    },
+    "5:9": {
+      "covered": 1,
+      "total": 1,
+      "errors": [],
+      "missing": []
+    },
+    "6:1": {
+      "covered": 322,
+      "total": 322,
+      "errors": [],
+      "missing": []
+    },
+    "6:2": {
+      "covered": 122,
+      "total": 122,
+      "errors": [],
+      "missing": []
+    },
+    "6:3": {
+      "covered": 33,
+      "total": 33,
+      "errors": [],
+      "missing": []
+    },
+    "6:4": {
+      "covered": 15,
+      "total": 15,
+      "errors": [],
+      "missing": []
+    },
+    "6:5": {
+      "covered": 6,
+      "total": 6,
+      "errors": [],
+      "missing": []
+    },
+    "6:6": {
+      "covered": 3,
+      "total": 3,
+      "errors": [],
+      "missing": []
+    },
+    "6:7": {
+      "covered": 1,
+      "total": 1,
+      "errors": [],
+      "missing": []
+    },
+    "6:8": {
+      "covered": 1,
+      "total": 1,
+      "errors": [],
+      "missing": []
+    },
+    "7:0": {
+      "covered": 150,
+      "total": 150,
+      "errors": [],
+      "missing": []
+    },
+    "7:1": {
+      "covered": 59,
+      "total": 59,
+      "errors": [],
+      "missing": []
+    },
+    "7:2": {
+      "covered": 26,
+      "total": 26,
+      "errors": [],
+      "missing": []
+    },
+    "7:3": {
+      "covered": 7,
+      "total": 7,
+      "errors": [],
+      "missing": []
+    },
+    "7:4": {
+      "covered": 4,
+      "total": 4,
+      "errors": [],
+      "missing": []
+    },
+    "7:5": {
+      "covered": 1,
+      "total": 1,
+      "errors": [],
+      "missing": []
+    },
+    "7:6": {
+      "covered": 1,
+      "total": 1,
+      "errors": [],
+      "missing": []
+    },
+    "8:0": {
+      "covered": 27,
+      "total": 27,
+      "errors": [],
+      "missing": []
+    },
+    "8:1": {
+      "covered": 8,
+      "total": 8,
+      "errors": [],
+      "missing": []
+    },
+    "8:2": {
+      "covered": 4,
+      "total": 4,
+      "errors": [],
+      "missing": []
+    },
+    "8:3": {
+      "covered": 1,
+      "total": 1,
+      "errors": [],
+      "missing": []
+    },
+    "8:4": {
+      "covered": 1,
+      "total": 1,
+      "errors": [],
+      "missing": []
+    },
+    "9:0": {
+      "covered": 4,
+      "total": 4,
+      "errors": [],
+      "missing": []
+    },
+    "9:1": {
+      "covered": 1,
+      "total": 1,
+      "errors": [],
+      "missing": []
+    },
+    "9:2": {
+      "covered": 1,
+      "total": 1,
+      "errors": [],
+      "missing": []
+    }
+  },
+  "endpoint3": {
+    "covered": 4201,
+    "total": 4201,
+    "errors": [],
+    "nodes": 109597,
+    "cert": 56405,
+    "missing": 0
+  }
+}

@@ -1,0 +1,7 @@
+{
+  matrices: 81,
+  endpointCompatible: 30,
+  partitions: 210,
+  balanced: 210,
+  noncomplementary: []
+}

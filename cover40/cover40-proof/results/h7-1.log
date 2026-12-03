@@ -1,0 +1,368 @@
+{ u: 7, eta: 1, total: 28, profiles: 26 }
+{
+  u: 7,
+  eta: 1,
+  twins: 2,
+  shape: [],
+  m: [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ],
+  floor: 19,
+  surplus: 1,
+  leaves: 3688,
+  candidates: 1865914,
+  coarse: 803940,
+  profiles: 2853864,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 2,
+  shape: [],
+  m: [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 1 ], [ 0, 0, 1, 0 ] ],
+  floor: 21,
+  surplus: 1,
+  leaves: 282,
+  candidates: 114,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 2,
+  shape: [],
+  m: [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 2 ], [ 0, 0, 2, 0 ] ],
+  floor: 23,
+  surplus: 1,
+  leaves: 82,
+  candidates: 4840,
+  coarse: 58,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 2,
+  shape: [],
+  m: [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 1 ], [ 0, 0, 0, 1 ], [ 0, 1, 1, 0 ] ],
+  floor: 23,
+  surplus: 1,
+  leaves: 930,
+  candidates: 6066,
+  coarse: 12,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 2,
+  shape: [],
+  m: [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 1 ], [ 0, 0, 0, 2 ], [ 0, 1, 2, 0 ] ],
+  floor: 25,
+  surplus: 1,
+  leaves: 231,
+  candidates: 1284,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 2,
+  shape: [],
+  m: [ [ 0, 0, 0, 0 ], [ 0, 0, 1, 1 ], [ 0, 1, 0, 2 ], [ 0, 1, 2, 0 ] ],
+  floor: 27,
+  surplus: 1,
+  leaves: 9,
+  candidates: 0,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 2,
+  shape: [],
+  m: [ [ 0, 0, 0, 1 ], [ 0, 0, 0, 1 ], [ 0, 0, 0, 1 ], [ 1, 1, 1, 0 ] ],
+  floor: 25,
+  surplus: 1,
+  leaves: 492,
+  candidates: 14034,
+  coarse: 420,
+  profiles: 594,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 2,
+  shape: [],
+  m: [ [ 0, 0, 0, 1 ], [ 0, 0, 1, 0 ], [ 0, 1, 0, 0 ], [ 1, 0, 0, 0 ] ],
+  floor: 23,
+  surplus: 1,
+  leaves: 354,
+  candidates: 238,
+  coarse: 2,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 2,
+  shape: [],
+  m: [ [ 0, 0, 0, 1 ], [ 0, 0, 1, 0 ], [ 0, 1, 0, 1 ], [ 1, 0, 1, 0 ] ],
+  floor: 25,
+  surplus: 1,
+  leaves: 242,
+  candidates: 6,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 2,
+  shape: [],
+  m: [ [ 0, 0, 0, 1 ], [ 0, 0, 1, 0 ], [ 0, 1, 0, 2 ], [ 1, 0, 2, 0 ] ],
+  floor: 27,
+  surplus: 1,
+  leaves: 69,
+  candidates: 36,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 2,
+  shape: [],
+  m: [ [ 0, 0, 0, 1 ], [ 0, 0, 1, 1 ], [ 0, 1, 0, 1 ], [ 1, 1, 1, 0 ] ],
+  floor: 27,
+  surplus: 1,
+  leaves: 293,
+  candidates: 2,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 2,
+  shape: [],
+  m: [ [ 0, 0, 0, 1 ], [ 0, 0, 2, 0 ], [ 0, 2, 0, 0 ], [ 1, 0, 0, 0 ] ],
+  floor: 25,
+  surplus: 1,
+  leaves: 20,
+  candidates: 0,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 2,
+  shape: [],
+  m: [ [ 0, 0, 0, 1 ], [ 0, 0, 2, 0 ], [ 0, 2, 0, 1 ], [ 1, 0, 1, 0 ] ],
+  floor: 27,
+  surplus: 1,
+  leaves: 92,
+  candidates: 92,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 2,
+  shape: [],
+  m: [ [ 0, 0, 0, 1 ], [ 0, 0, 2, 1 ], [ 0, 2, 0, 1 ], [ 1, 1, 1, 0 ] ],
+  floor: 29,
+  surplus: 1,
+  leaves: 51,
+  candidates: 39,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 2,
+  shape: [],
+  m: [ [ 0, 0, 0, 2 ], [ 0, 0, 2, 0 ], [ 0, 2, 0, 0 ], [ 2, 0, 0, 0 ] ],
+  floor: 27,
+  surplus: 1,
+  leaves: 86,
+  candidates: 0,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 2,
+  shape: [],
+  m: [ [ 0, 0, 1, 1 ], [ 0, 0, 1, 1 ], [ 1, 1, 0, 0 ], [ 1, 1, 0, 0 ] ],
+  floor: 27,
+  surplus: 1,
+  leaves: 448,
+  candidates: 53128,
+  coarse: 1228,
+  profiles: 1332,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 2,
+  shape: [],
+  m: [ [ 0, 0, 1, 1 ], [ 0, 0, 1, 1 ], [ 1, 1, 0, 1 ], [ 1, 1, 1, 0 ] ],
+  floor: 29,
+  surplus: 1,
+  leaves: 36,
+  candidates: 0,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 2,
+  shape: [],
+  m: [ [ 0, 0, 1, 1 ], [ 0, 0, 1, 2 ], [ 1, 1, 0, 0 ], [ 1, 2, 0, 0 ] ],
+  floor: 29,
+  surplus: 1,
+  leaves: 72,
+  candidates: 25,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 2,
+  shape: [],
+  m: [ [ 0, 1, 1, 1 ], [ 1, 0, 1, 1 ], [ 1, 1, 0, 1 ], [ 1, 1, 1, 0 ] ],
+  floor: 31,
+  surplus: 1,
+  leaves: 18,
+  candidates: 48,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 1,
+  shape: [ [ [Array], [Array], [Array], [Array] ] ],
+  m: [ [ 0, 0 ], [ 0, 0 ] ],
+  floor: 25,
+  surplus: 1,
+  leaves: 231,
+  candidates: 1284,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 1,
+  shape: [ [ [Array], [Array], [Array], [Array] ] ],
+  m: [ [ 0, 1 ], [ 1, 0 ] ],
+  floor: 27,
+  surplus: 1,
+  leaves: 67,
+  candidates: 1422,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 1,
+  shape: [ [ [Array], [Array], [Array], [Array] ] ],
+  m: [ [ 0, 2 ], [ 2, 0 ] ],
+  floor: 29,
+  surplus: 1,
+  leaves: 31,
+  candidates: 795,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 0,
+  shape: [
+    [ [Array], [Array], [Array], [Array] ],
+    [ [Array], [Array], [Array], [Array] ]
+  ],
+  m: [],
+  floor: 31,
+  surplus: 1,
+  leaves: 28,
+  candidates: 1760,
+  coarse: 2,
+  profiles: 10,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 1,
+  shape: [ [ [Array], [Array], [Array], [Array], [Array], [Array] ] ],
+  m: [],
+  floor: 31,
+  surplus: 1,
+  leaves: 96,
+  candidates: 241926,
+  coarse: 144,
+  profiles: 828,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 1,
+  shape: [ [ [Array], [Array], [Array], [Array], [Array], [Array] ] ],
+  m: [],
+  floor: 31,
+  surplus: 1,
+  leaves: 42,
+  candidates: 76,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 1,
+  twins: 1,
+  shape: [ [ [Array], [Array], [Array], [Array], [Array], [Array] ] ],
+  m: [],
+  floor: 31,
+  surplus: 1,
+  leaves: 14,
+  candidates: 16,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}

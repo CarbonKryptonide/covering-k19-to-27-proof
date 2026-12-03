@@ -1,0 +1,60 @@
+{
+  p: 4,
+  q: 7,
+  profiles: 16424,
+  candidates: 0,
+  from: 0,
+  to: 0,
+  done: 0,
+  nodes: 0,
+  cert: 0,
+  unfinished: 0,
+  found: 0,
+  excluded: 0,
+  badCert: 0
+}
+{
+  p: 5,
+  q: 6,
+  profiles: 21475,
+  candidates: 0,
+  from: 0,
+  to: 0,
+  done: 0,
+  nodes: 0,
+  cert: 0,
+  unfinished: 0,
+  found: 0,
+  excluded: 0,
+  badCert: 0
+}
+{
+  p: 4,
+  q: 6,
+  profiles: 191112,
+  candidates: 1313,
+  from: 0,
+  to: 1313,
+  done: 1313,
+  nodes: 1313,
+  cert: 1312,
+  unfinished: 0,
+  found: 0,
+  excluded: 1313,
+  badCert: 0
+}
+{
+  p: 5,
+  q: 5,
+  profiles: 227473,
+  candidates: 2075,
+  from: 0,
+  to: 2075,
+  done: 2075,
+  nodes: 2089,
+  cert: 2082,
+  unfinished: 0,
+  found: 0,
+  excluded: 2075,
+  badCert: 0
+}

@@ -1,0 +1,3 @@
+{ t: 1, anchors: 8, nodes: 17410, cert: 8641 }
+{ t: 2, anchors: 8, nodes: 11386, cert: 5627 }
+{ t: 3, anchors: 0, nodes: 0, cert: 0 }

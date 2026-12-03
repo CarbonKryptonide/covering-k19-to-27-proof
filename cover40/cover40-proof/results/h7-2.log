@@ -1,0 +1,99 @@
+{ u: 7, eta: 2, total: 8, profiles: 7 }
+{
+  u: 7,
+  eta: 2,
+  twins: 3,
+  shape: [],
+  m: [ [ 0, 0, 0 ], [ 0, 0, 0 ], [ 0, 0, 0 ] ],
+  floor: 20,
+  surplus: 2,
+  leaves: 2688,
+  candidates: 1620504,
+  coarse: 685230,
+  profiles: 5266908,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 2,
+  twins: 3,
+  shape: [],
+  m: [ [ 0, 0, 0 ], [ 0, 0, 1 ], [ 0, 1, 0 ] ],
+  floor: 22,
+  surplus: 2,
+  leaves: 282,
+  candidates: 114,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 2,
+  twins: 3,
+  shape: [],
+  m: [ [ 0, 0, 0 ], [ 0, 0, 2 ], [ 0, 2, 0 ] ],
+  floor: 24,
+  surplus: 2,
+  leaves: 82,
+  candidates: 4840,
+  coarse: 26,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 2,
+  twins: 3,
+  shape: [],
+  m: [ [ 0, 0, 1 ], [ 0, 0, 1 ], [ 1, 1, 0 ] ],
+  floor: 24,
+  surplus: 2,
+  leaves: 930,
+  candidates: 6066,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 2,
+  twins: 3,
+  shape: [],
+  m: [ [ 0, 0, 1 ], [ 0, 0, 2 ], [ 1, 2, 0 ] ],
+  floor: 26,
+  surplus: 2,
+  leaves: 231,
+  candidates: 1284,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 2,
+  twins: 3,
+  shape: [],
+  m: [ [ 0, 1, 1 ], [ 1, 0, 2 ], [ 1, 2, 0 ] ],
+  floor: 28,
+  surplus: 2,
+  leaves: 9,
+  candidates: 0,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}
+{
+  u: 7,
+  eta: 2,
+  twins: 2,
+  shape: [ [ [Array], [Array], [Array], [Array] ] ],
+  m: [ [ 0 ] ],
+  floor: 26,
+  surplus: 2,
+  leaves: 231,
+  candidates: 1284,
+  coarse: 0,
+  profiles: 0,
+  survivors: 0
+}

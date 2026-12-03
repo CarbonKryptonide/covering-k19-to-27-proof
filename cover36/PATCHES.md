@@ -1,0 +1,52 @@
+# Source repairs for the 36-point boundary
+
+Compared the complete inner archive to the repaired source. Every one of its 58 JavaScript files is covered by exactly one of the [marginal](MARGINAL-AUDIT.md), [saturated](SAT-AUDIT.md) and [nonsaturated](NONSAT-AUDIT.md) audits. Those reports also classify all unmodified caches.
+
+<!-- table -->
+| Patched source | Original lines → repaired lines | Before and after |
+|---|---|---|
+| [conditional-two-pair-r8-complete.js](cover36-proof/code/conditional-two-pair-r8-complete.js) | 238 → 238, 259 → 259 | A first-success DFS marked states on entry. Successful paths now clear those markers. All 213 candidates must close and report measured totals. [Contract](SAT-AUDIT.md) |
+| [conditional-two-pair-r8.js](cover36-proof/code/conditional-two-pair-r8.js) | 141 → 141–143 | The conditional candidate list was available only as console output. The module returns the live list for its caller. [Contract](SAT-AUDIT.md) |
+| [conditional-two-pair-r9.js](cover36-proof/code/conditional-two-pair-r9.js) | 276 → 276, 299 → 299–300 | The local first-success DFS now clears successful markers and reports the measured final joint count. [Contract](SAT-AUDIT.md) |
+| [corank-four-regular-completion-1.js](cover36-proof/code/corank-four-regular-completion-1.js) | 200 → 200 | Add full tested = elementary + certified accounting and require a completion for every tuple. [Contract](NONSAT-AUDIT.md) |
+| [corank-four-regular-inventory-1.js](cover36-proof/code/corank-four-regular-inventory-1.js) | 329 → 329, after 337 → 338 | Local allocation memo previously marked a state before search. Only exhausted failures enter the set. [Contract](NONSAT-AUDIT.md) |
+| [corank-four-zero-one-corrected-1.js](cover36-proof/code/corank-four-zero-one-corrected-1.js) | 271 → 271 | Keep the exact zero/one-class checks and emit machine-readable JSON. [Contract](NONSAT-AUDIT.md) |
+| [corank-three-corrected-1.js](cover36-proof/code/corank-three-corrected-1.js) | 409 → 409 | Keep the exact terminal accounting and emit machine-readable JSON. [Contract](NONSAT-AUDIT.md) |
+| [five-saturated-pairs-2.js](cover36-proof/code/five-saturated-pairs-2.js) | 44 → 44–47 | Previously printed sign-matrix counts. Now requires the full inventory and zero balanced solutions. [Contract](SAT-AUDIT.md) |
+| [four-pairs-low-endpoints-1.js](cover36-proof/code/four-pairs-low-endpoints-1.js) | after 64 → 65–66 | Previously printed noncomplementary assignments. Require all 210 arrangements and an empty exception list. [Contract](SAT-AUDIT.md) |
+| [high-coranks-corrected-1.js](cover36-proof/code/high-coranks-corrected-1.js) | after 235 → 236–239, 244 → 248 | Replace aggregate-only inventory identity with ordered low masks and anchor IDs for generation and each solved slice. [Contract](NONSAT-AUDIT.md) |
+| [high-saturated-trace-replay-1.js](cover36-proof/code/high-saturated-trace-replay-1.js) | after 308 → 309–311, 312 → 315–317, after 317 → 323 | Export the generator and allow a regenerated inventory to be reused across exact slices. [Contract](SAT-AUDIT.md) |
+| [independent-raw45.js](cover36-proof/code/independent-raw45.js) | 200–203 → 200–202, 208 → 207, after 219 → 219, 267–270 → 267–269, 275 → 274, after 286 → 286, 290 → 290, 352 → after 351, after 364 → 364, 407 → after 406, after 428 → 428, 533–534 → 533–541, 538 → 545, 546 → 553 | Replace shared DFS on-entry marking with failure-only pruning. Retain each feasible X histogram. Enforce the terminal contract in the detailed audit. [Contract](MARGINAL-AUDIT.md) |
+| [isolated-mid-corank-replays-1.js](cover36-proof/code/isolated-mid-corank-replays-1.js) | 242 → 242 | Require 22 base geometries, a valid surplus, and emit explicit case/certificate/uncertainty counts. [Contract](NONSAT-AUDIT.md) |
+| [isolated-mid-corank-replays-2.js](cover36-proof/code/isolated-mid-corank-replays-2.js) | 242 → 242 | Require 22 base geometries, a valid surplus, and emit explicit case/certificate/uncertainty counts. [Contract](NONSAT-AUDIT.md) |
+| [joint-marginal-cached-sym.js](cover36-proof/code/joint-marginal-cached-sym.js) | 194–197 → 194–196, 202 → 201, after 213 → 213, 259–262 → 259–261, 267 → 266, after 278 → 278, 343 → after 342, after 355 → 355, 396 → after 395, after 417 → 417 | Replace shared DFS on-entry marking with failure-only pruning. Retain each feasible X histogram. Enforce the terminal contract in the detailed audit. [Contract](MARGINAL-AUDIT.md) |
+| [joint-marginal-finish-sym.js](cover36-proof/code/joint-marginal-finish-sym.js) | 193–196 → 193–195, 201 → 200, after 212 → 212, 258–261 → 258–260, 266 → 265, after 277 → 277, 342 → after 341, after 354 → 354, 395 → after 394, after 416 → 416, after 520 → 521, after 523 → 525–526 | Replace shared DFS on-entry marking with failure-only pruning. Retain each feasible X histogram. Enforce the terminal contract in the detailed audit. [Contract](MARGINAL-AUDIT.md) |
+| [joint-marginal-finish.js](cover36-proof/code/joint-marginal-finish.js) | 193–196 → 193–195, 201 → 200, after 212 → 212, 258–261 → 258–260, 266 → 265, after 277 → 277, 342 → after 341, after 354 → 354, 395 → after 394, after 416 → 416, after 492 → 493, after 495 → 497–498 | Replace shared DFS on-entry marking with failure-only pruning. Retain each feasible X histogram. Enforce the terminal contract in the detailed audit. [Contract](MARGINAL-AUDIT.md) |
+| [low-coranks-corrected-1.js](cover36-proof/code/low-coranks-corrected-1.js) | 1 → 1, 140 → 140 | Emit the full determinant and cost-two boundary arrays as JSON. [Contract](NONSAT-AUDIT.md) |
+| [nonsat36-support.js](cover36-proof/code/nonsat36-support.js) | 214–221 → 214–223 | Previously could exit zero on an open system or short input. Check the inventory horizon, exact visited count and survivors. [Contract](NONSAT-AUDIT.md) |
+| [r8-single-pair-two-sided.js](cover36-proof/code/r8-single-pair-two-sided.js) | 225 → 225 | The per-query first-success DFS now unmarks successful paths. The finisher requires the exact identities of both passed inputs. [Contract](SAT-AUDIT.md) |
+| [r9-single-pair-two-sided.js](cover36-proof/code/r9-single-pair-two-sided.js) | 180–181 → 180–183, 186 → 188–189 | Verify all 512 masks containing both free columns were inspected for the one intermediate survivor. [Contract](SAT-AUDIT.md) |
+| [residual-marginals-cached-sym.js](cover36-proof/code/residual-marginals-cached-sym.js) | 193–196 → 193–195, 201 → 200, after 212 → 212, 258–261 → 258–260, 266 → 265, after 277 → 277 | Replace shared DFS on-entry marking with failure-only pruning. Retain each feasible X histogram. Enforce the terminal contract in the detailed audit. [Contract](MARGINAL-AUDIT.md) |
+| [residual-marginals-cached.js](cover36-proof/code/residual-marginals-cached.js) | 193–196 → 193–195, 201 → 200, after 212 → 212, 258–261 → 258–260, 266 → 265, after 277 → 277 | Replace shared DFS on-entry marking with failure-only pruning. Retain each feasible X histogram. Enforce the terminal contract in the detailed audit. [Contract](MARGINAL-AUDIT.md) |
+| [residual-marginals-sym.js](cover36-proof/code/residual-marginals-sym.js) | 192–195 → 192–194, 200 → 199, after 211 → 211, 257–260 → 257–259, 265 → 264, after 276 → 276, 371–372 → 371–375 | Replace shared DFS on-entry marking with failure-only pruning. Retain each feasible X histogram. Enforce the terminal contract in the detailed audit. [Contract](MARGINAL-AUDIT.md) |
+| [residual-marginals.js](cover36-proof/code/residual-marginals.js) | 192–195 → 192–194, 200 → 199, after 211 → 211, 257–260 → 257–259, 265 → 264, after 276 → 276, 342–344 → 342–350 | Replace shared DFS on-entry marking with failure-only pruning. Retain each feasible X histogram. Enforce the terminal contract in the detailed audit. [Contract](MARGINAL-AUDIT.md) |
+| [trace36-all.js](cover36-proof/code/trace36-all.js) | after 308 → 309–311, after 326 → 330 | Expose the existing screen generator for regeneration with ordered inventory comparison. [Contract](SAT-AUDIT.md) |
+| [trace36-four-group-cut.js](cover36-proof/code/trace36-four-group-cut.js) | after 350 → 351–353, after 368 → 372 | Expose the existing four-group screen to regenerate the entire native inventory. [Contract](SAT-AUDIT.md) |
+| [trace36-r8-twopair-conditional.js](cover36-proof/code/trace36-r8-twopair-conditional.js) | 212 → 212 | Replace the archived candidate-log read with the live generator and assert its distinct target count. [Contract](SAT-AUDIT.md) |
+| [two-pair-44-finish.js](cover36-proof/code/two-pair-44-finish.js) | 103 → 103–104, 199–202 → 200–202, 207 → 207, 219–221 → 219–222, 268–271 → 269–271, 276 → 276, after 287 → 288, 291 → 292, 355 → after 355, after 367 → 368, 410 → after 410, after 431 → 432, 534–537 → 535–546 | Replace shared DFS on-entry marking with failure-only pruning. Retain each feasible X histogram. Enforce the terminal contract in the detailed audit. Dynamic index-and-vector handoff links the two passes. The all-Y filter also retains every feasible histogram. [Contract](MARGINAL-AUDIT.md) |
+| [two-pair-44-initial.js](cover36-proof/code/two-pair-44-initial.js) | 200–203 → 200–202, 208 → 207, after 219 → 219, 267–270 → 267–269, 275 → 274, after 286 → 286, 290 → 290, 352 → after 351, after 364 → 364, 407 → after 406, after 428 → 428, 528–530 → 528–542 | Replace shared DFS on-entry marking with failure-only pruning. Retain each feasible X histogram. Enforce the terminal contract in the detailed audit. Dynamic index-and-vector handoff links the two passes. [Contract](MARGINAL-AUDIT.md) |
+| [u7-empty-low-inventory.js](cover36-proof/code/u7-empty-low-inventory.js) | 60 → 60–62 | Require all six partial geometry counts and all 20 final geometries before success. [Contract](NONSAT-AUDIT.md) |
+<!-- table -->
+
+31 source files changed. The other 27 have the original source lines. Line ranges refer to the original and repaired files at the same archive paths.
+
+## Four-witness regression
+
+The gate checks the production predicate, its caller, all eleven column loads, row admissibility, histogram counts and both integer excess totals. [Regression program](verify_cache_fixes.py) and [live observations](regression-results.json).
+
+| Raw index | Histogram predicate | Original | Repaired |
+|---:|---|---|---|
+| 18,798 | (4,5,1) prefix | rejected | accepted and retained |
+| 77,508 | (4,5,1) suffix | rejected | accepted and retained |
+| 1,304 | (4,4,1) | rejected | accepted and retained |
+| 12,913 | (4,4,0) | rejected | accepted and retained |

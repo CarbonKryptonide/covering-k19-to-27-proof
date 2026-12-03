@@ -1,0 +1,4 @@
+{"u":6,"eta":5,"total":4,"retained":3}
+{"u":6,"eta":5,"twins":5,"shape":[],"m":[[0,0],[0,0]],"f":17,"first":[63,455,729,874,948,1260,1393],"surplus":5,"leaves":16589,"candidates":1322343,"coarse":229389,"profiles":2726640,"survivors":0}
+{"u":6,"eta":5,"twins":5,"shape":[],"m":[[0,1],[1,0]],"f":19,"first":[63,455,729,1258,1803,2394,4506],"surplus":5,"leaves":60,"candidates":0,"coarse":0,"profiles":0,"survivors":0}
+{"u":6,"eta":5,"twins":5,"shape":[],"m":[[0,2],[2,0]],"f":21,"first":[63,455,729,874,1260,2290,4338],"surplus":5,"leaves":432,"candidates":1692,"coarse":12,"profiles":0,"survivors":0}

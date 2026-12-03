@@ -1,0 +1,4 @@
+{
+  tested: 420,
+  survive: [ { R: [Array], g: [Array], f: 11, q: 3, E: 0, shape: [], eta: 11 } ]
+}

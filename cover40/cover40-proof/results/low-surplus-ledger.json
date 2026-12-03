@@ -1,0 +1,22 @@
+{
+  "p5-1": {
+    "inventory": 138,
+    "direct": 137,
+    "isolated": 1
+  },
+  "p5-2": {
+    "inventory": 55,
+    "direct": 55,
+    "isolated": 0
+  },
+  "p6-0": {
+    "inventory": 295,
+    "direct": 295,
+    "isolated": 0
+  },
+  "p6-1": {
+    "inventory": 109,
+    "direct": 109,
+    "isolated": 0
+  }
+}

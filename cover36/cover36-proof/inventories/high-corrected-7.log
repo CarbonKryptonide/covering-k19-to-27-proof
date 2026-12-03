@@ -1,0 +1,13 @@
+{
+  i: 7,
+  corank: 9,
+  eta: 1,
+  profiles: 4,
+  inventory: 16,
+  start: 0,
+  end: 0,
+  anchors: 0,
+  nodes: 0,
+  cert: 0,
+  open: 0
+}
