@@ -1,10 +1,12 @@
 # Computational Verification Archive: C(2k−2, k, 3) = 14 (19 ≤ k ≤ 30) and Odd-Point Threshold C(2k−1, k, 3) = 14 (k ≥ 10)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24788208.svg)](https://doi.org/10.5281/zenodo.24788208)
+
 This self-contained archival release supplies the complete, repaired, and 100% live-replayed computational verification artifacts establishing **$C(2k-2, k, 3) = 14$ for $19 \le k \le 27$** (together with secondary Node.js cross-checks for **$28 \le k \le 30$**).
 
 Combined with:
 - our three published **zero-LP Lean 4.19.0** formalizations for $k = 28, 29, 30$:
-  - `cover54-lean4` ($C(54, 28, 3) = 14$, GitHub CI verified, tag `v1.0.0`),
+  - `cover54-lean4` ($C(54, 28, 3) = 14$, Zenodo DOI `10.5281/zenodo.24638094`),
   - `cover56-lean4` ($C(56, 29, 3) = 14$, Zenodo DOI `10.5281/zenodo.24588166`),
   - `cover58-lean4` ($C(58, 30, 3) = 14$, Zenodo DOI `10.5281/zenodo.24578611`),
 - Rob Gardiner's Lean-verified theorems for $k \ge 31$ (`v1.2.0`, Zenodo DOI `10.5281/zenodo.23512290`) and $C(34, 18, 3) = 13$ (`v1.5.0`, Zenodo DOI `10.5281/zenodo.23616283`; attaining 13-block construction from LJCR 2009), and
