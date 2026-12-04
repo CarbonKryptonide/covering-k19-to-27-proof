@@ -1,13 +1,13 @@
 # Computational Verification Archive: C(2k−2, k, 3) = 14 (19 ≤ k ≤ 30) and Odd-Point Threshold C(2k−1, k, 3) = 14 (k ≥ 10)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24788208.svg)](https://doi.org/10.5281/zenodo.24788208)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24812655.svg)](https://doi.org/10.5281/zenodo.24812655)
 
 This self-contained archival release supplies the complete, repaired, and 100% live-replayed computational verification artifacts establishing **$C(2k-2, k, 3) = 14$ for $19 \le k \le 27$** (together with secondary Node.js cross-checks for **$28 \le k \le 30$**).
 
 Combined with:
 - our three published **zero-LP Lean 4.19.0** formalizations for $k = 28, 29, 30$:
   - `cover54-lean4` ($C(54, 28, 3) = 14$, Zenodo DOI `10.5281/zenodo.24638094`),
-  - `cover56-lean4` ($C(56, 29, 3) = 14$, Zenodo DOI `10.5281/zenodo.24588166`),
+  - `cover56-lean4` ($C(56, 29, 3) = 14$, Zenodo DOI `10.5281/zenodo.24588167`; concept DOI `10.5281/zenodo.24588166`),
   - `cover58-lean4` ($C(58, 30, 3) = 14$, Zenodo DOI `10.5281/zenodo.24578611`),
 - Rob Gardiner's Lean-verified theorems for $k \ge 31$ (`v1.2.0`, Zenodo DOI `10.5281/zenodo.23512290`) and $C(34, 18, 3) = 13$ (`v1.5.0`, Zenodo DOI `10.5281/zenodo.23616283`; attaining 13-block construction from LJCR 2009), and
 - the point-doubling inequality $C(2k-1, k, 3) \ge C(4k-2, 2k, 3)$ plus explicit mod-4 14-block constructions (verified in `audit-reports/odd-family.md`),
@@ -24,7 +24,7 @@ The trusted computing base (TCB) audit adds a Lean 4.19.0 proof of Farkas infeas
 
 The suite covers 83 JavaScript proof files across `cover36` (58) and `cover38` (25). It cross-validates the packed endpoint orbit encoding against an exact canonical orbit representation over all 408,420 generated endpoint configurations. The remaining audits are documented in [`cover40/PATCHES.md`](cover40/PATCHES.md) and [`audit-reports/k22-30.md`](audit-reports/k22-30.md).
 
-The Zenodo badge links to the v1.0.0 archive.
+Zenodo DOIs: `10.5281/zenodo.24812655` (`v1.1.0`, includes `tcb_audit/` and `REPRODUCE.md`), `10.5281/zenodo.24788208` (`v1.0.0`), and concept DOI `10.5281/zenodo.24788207` (always resolves to the latest version).
 
 ---
 
