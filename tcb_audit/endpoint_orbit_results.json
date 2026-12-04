@@ -1,0 +1,30 @@
+[
+  {
+    "v": 36,
+    "pairs": 3,
+    "native": 23832,
+    "orbits": 4201,
+    "partition_disagreements": 0
+  },
+  {
+    "v": 36,
+    "pairs": 4,
+    "native": 180378,
+    "orbits": 7582,
+    "partition_disagreements": 0
+  },
+  {
+    "v": 38,
+    "pairs": 3,
+    "native": 23832,
+    "orbits": 4201,
+    "partition_disagreements": 0
+  },
+  {
+    "v": 38,
+    "pairs": 4,
+    "native": 180378,
+    "orbits": 7582,
+    "partition_disagreements": 0
+  }
+]

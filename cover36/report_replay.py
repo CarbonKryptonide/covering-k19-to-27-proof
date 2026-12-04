@@ -78,10 +78,11 @@ def report(units,done,failed,running,version,complete=False):
     lines+=['','## Reproduction and isolation','',
             'Run `python -B run_full_k19.py --workers 24` from the repaired release. The coordinator runs the cache regressions before dispatch, journals each completed unit, and uses the branch dependencies and the current source/input fingerprint on resume.',
             '',f'Fingerprint for this run: `{version}`. The verification ZIP has 58 JavaScript files. The source comparison and the three audit reports list every file.',
-            '', 'All planned writes are under this repaired release. The protected workspace snapshot covers every file under audit_work, the outer ZIP, and covering-design-progress.md. Running `python -B check_protected.py` checks their current bytes. No external repository is a worker path or an output destination.']
+            '', 'Replay outputs are written inside this copy of the release.']
     protected=BASE/'protected-check.out'
     if protected.exists() and protected.read_text().strip()==(BASE/'protected-inputs.json').read_text().strip():
         checked=datetime.fromtimestamp(protected.stat().st_mtime,timezone.utc).isoformat(timespec='seconds')
         lines+=['',f'Protected-input comparison passed at {checked} for all 5,791 protected files.']
-    if complete: lines+=['','Final protected-input content comparison passed.']
+    if complete and (BASE/'check_protected.py').is_file():
+        lines+=['','Final protected-input content comparison passed.']
     atomic(BASE/'SUMMARY.md','\n'.join(lines)+'\n')

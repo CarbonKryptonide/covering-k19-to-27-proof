@@ -1,0 +1,92 @@
+{
+  "gram_expansions": [
+    [
+      36,
+      "corank-four-regular-inventory-1.js",
+      113,
+      4
+    ],
+    [
+      36,
+      "corank-four-zero-one-corrected-1.js",
+      92,
+      4
+    ],
+    [
+      36,
+      "corank-four-zero-one-corrected-1.js",
+      137,
+      3
+    ],
+    [
+      36,
+      "corank-three-corrected-1.js",
+      93,
+      3
+    ],
+    [
+      36,
+      "corank-three-corrected-1.js",
+      134,
+      3
+    ],
+    [
+      38,
+      "screen_cover_38_corank4_oneF.js",
+      89,
+      4
+    ],
+    [
+      38,
+      "screen_cover_38_corank4_regular.js",
+      82,
+      4
+    ],
+    [
+      38,
+      "screen_cover_38_corank4_regular.js",
+      226,
+      4
+    ],
+    [
+      38,
+      "screen_cover_38_low2.js",
+      90,
+      3
+    ]
+  ],
+  "retained_graphs": {
+    "36": {
+      "groups": 30,
+      "graphs": 1475,
+      "min_regular": 1,
+      "max_row_bits": 10
+    },
+    "38": {
+      "groups": 29,
+      "graphs": 1175,
+      "min_regular": 4,
+      "max_row_bits": 10
+    }
+  },
+  "sqrt_budgets": [
+    0,
+    128
+  ],
+  "empty_inventory_cli": {
+    "s": 1,
+    "p": 4,
+    "q": 7,
+    "profiles": 0,
+    "candidates": 0,
+    "from": 0,
+    "to": 0,
+    "done": 0,
+    "nodes": 0,
+    "cert": 0,
+    "unfinished": 0,
+    "found": 0,
+    "excluded": 0,
+    "badCert": 0
+  }
+}

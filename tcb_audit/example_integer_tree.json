@@ -1,0 +1,33 @@
+{
+  "problem": "synthetic integer partition at x=0",
+  "A": [
+    [
+      2
+    ],
+    [
+      -2
+    ]
+  ],
+  "b": [
+    1,
+    -1
+  ],
+  "tree": {
+    "column": 0,
+    "floor": 0,
+    "le": {
+      "y": [
+        0,
+        1,
+        2
+      ]
+    },
+    "ge": {
+      "y": [
+        1,
+        0,
+        2
+      ]
+    }
+  }
+}

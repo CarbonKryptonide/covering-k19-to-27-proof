@@ -36,8 +36,7 @@ def require(condition, message):
 
 
 def digest(file):
-    with file.open("rb") as stream:
-        return hashlib.file_digest(stream, "sha256").hexdigest()
+    return hashlib.sha256(file.read_bytes()).hexdigest()
 
 
 def json_lines(file):

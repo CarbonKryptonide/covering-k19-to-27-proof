@@ -47,17 +47,13 @@ def load(path):
 
 
 def rows(path):
+    if not path.exists():
+        return []
     return [json.loads(line) for line in path.read_text(encoding='utf-8').splitlines()]
 
 
 def sha(path):
-    with path.open('rb') as f:
-        return sha256_file(f)
-
-
-def sha256_file(f):
-    from hashlib import file_digest
-    return file_digest(f, 'sha256').hexdigest()
+    return sha256(path.read_bytes()).hexdigest()
 
 
 @dataclass(frozen=True)

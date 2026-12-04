@@ -1,0 +1,784 @@
+{
+  "python": "3.13.17",
+  "node": "v26.13.1",
+  "certificates": [
+    {
+      "file": "certificates/36-corank-four-regular-completion-1.json",
+      "rows": 410,
+      "columns": 358,
+      "weighted_b": -12,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 4,
+      "max_abs_b": 21,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-corank-four-regular-split.json",
+      "rows": 410,
+      "columns": 358,
+      "weighted_b": -12,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 4,
+      "max_abs_b": 21,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-corank-three-corrected-1.json",
+      "rows": 582,
+      "columns": 528,
+      "weighted_b": -115,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 4,
+      "max_abs_b": 17,
+      "max_y": 9,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-corank4-column-orbits.json",
+      "rows": 1262,
+      "columns": 1199,
+      "weighted_b": -18,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 6,
+      "max_abs_b": 25,
+      "max_y": 2,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-corank4-joint-roles.json",
+      "rows": 1262,
+      "columns": 1199,
+      "weighted_b": -18,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 6,
+      "max_abs_b": 25,
+      "max_y": 2,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-five-saturated-pairs-1.json",
+      "rows": 65,
+      "columns": 22,
+      "weighted_b": -9,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 1,
+      "max_abs_b": 17,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-four-pairs-low-endpoints-2.json",
+      "rows": 21,
+      "columns": 64,
+      "weighted_b": -13,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 1,
+      "max_abs_b": 28,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-high-coranks-corrected-1.json",
+      "rows": 91,
+      "columns": 44,
+      "weighted_b": -2,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 4,
+      "max_abs_b": 25,
+      "max_y": 4,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-high-saturated-trace-replay-1.json",
+      "rows": 57,
+      "columns": 53,
+      "weighted_b": -1,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 1,
+      "max_abs_b": 17,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-isolated-mid-corank-replays-1.json",
+      "rows": 54,
+      "columns": 1081,
+      "weighted_b": -10,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 4,
+      "max_abs_b": 26,
+      "max_y": 2,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-isolated-mid-corank-replays-2.json",
+      "rows": 49,
+      "columns": 1226,
+      "weighted_b": -12,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 4,
+      "max_abs_b": 33,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-nonsat36-anchor-orbits.json",
+      "rows": 1220,
+      "columns": 1173,
+      "weighted_b": -1,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 4,
+      "max_abs_b": 28,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-nonsat36-anchor-prefix.json",
+      "rows": 1220,
+      "columns": 1173,
+      "weighted_b": -1,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 4,
+      "max_abs_b": 28,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-nonsat36-anchor-regular-any.json",
+      "rows": 1220,
+      "columns": 1173,
+      "weighted_b": -1,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 4,
+      "max_abs_b": 28,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-nonsat36-anchor-stabilizer.json",
+      "rows": 1220,
+      "columns": 1173,
+      "weighted_b": -1,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 4,
+      "max_abs_b": 28,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-nonsat36-anchor.json",
+      "rows": 1447,
+      "columns": 1402,
+      "weighted_b": -11,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 3,
+      "max_abs_b": 29,
+      "max_y": 2,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-nonsat36-support.json",
+      "rows": 1447,
+      "columns": 1402,
+      "weighted_b": -18,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 3,
+      "max_abs_b": 29,
+      "max_y": 3,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-three-pairs-cached.json",
+      "rows": 161,
+      "columns": 123,
+      "weighted_b": -1,
+      "minimum_weighted_column": 1,
+      "max_abs_A": 5,
+      "max_abs_b": 36,
+      "max_y": 2,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-three-pairs-low-endpoint-replay-1.json",
+      "rows": 161,
+      "columns": 123,
+      "weighted_b": -1,
+      "minimum_weighted_column": 1,
+      "max_abs_A": 5,
+      "max_abs_b": 36,
+      "max_y": 2,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-trace36-all.json",
+      "rows": 53,
+      "columns": 135,
+      "weighted_b": -25,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 1,
+      "max_abs_b": 17,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-trace36-four-group-cut.json",
+      "rows": 53,
+      "columns": 135,
+      "weighted_b": -25,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 1,
+      "max_abs_b": 17,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-trace36-r10-oneside.json",
+      "rows": 49,
+      "columns": 27,
+      "weighted_b": -5,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 1,
+      "max_abs_b": 17,
+      "max_y": 2,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-trace36-r10-twopair-oneside.json",
+      "rows": 53,
+      "columns": 23,
+      "weighted_b": -6,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 1,
+      "max_abs_b": 17,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-trace36-r8-oneside.json",
+      "rows": 49,
+      "columns": 53,
+      "weighted_b": -2,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 1,
+      "max_abs_b": 17,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-trace36-r8-twopair-conditional.json",
+      "rows": 53,
+      "columns": 74,
+      "weighted_b": -1,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 1,
+      "max_abs_b": 17,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-trace36-r8-twopair-oneside.json",
+      "rows": 53,
+      "columns": 74,
+      "weighted_b": -1,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 1,
+      "max_abs_b": 17,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-trace36-r9-oneside.json",
+      "rows": 49,
+      "columns": 43,
+      "weighted_b": -10,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 1,
+      "max_abs_b": 17,
+      "max_y": 2,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-trace36-r9-twopair-oneside.json",
+      "rows": 53,
+      "columns": 16,
+      "weighted_b": -5,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 1,
+      "max_abs_b": 17,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-trace36-side-variance.json",
+      "rows": 53,
+      "columns": 32,
+      "weighted_b": -12,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 1,
+      "max_abs_b": 17,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/36-u7-empty-triple-anchor.json",
+      "rows": 383,
+      "columns": 330,
+      "weighted_b": -1,
+      "minimum_weighted_column": 1,
+      "max_abs_A": 4,
+      "max_abs_b": 25,
+      "max_y": 4,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/38-screen_cover_38_alt_canon.json",
+      "rows": 467,
+      "columns": 424,
+      "weighted_b": -11,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 3,
+      "max_abs_b": 30,
+      "max_y": 2,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/38-screen_cover_38_corank10_1.json",
+      "rows": 84,
+      "columns": 50,
+      "weighted_b": -3,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 4,
+      "max_abs_b": 29,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/38-screen_cover_38_corank4_exact.json",
+      "rows": 915,
+      "columns": 865,
+      "weighted_b": -11,
+      "minimum_weighted_column": 2,
+      "max_abs_A": 4,
+      "max_abs_b": 21,
+      "max_y": 2,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/38-screen_cover_38_corank9.json",
+      "rows": 82,
+      "columns": 31,
+      "weighted_b": -1,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 4,
+      "max_abs_b": 26,
+      "max_y": 12,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/38-screen_cover_38_four_1.json",
+      "rows": 61,
+      "columns": 30,
+      "weighted_b": -21,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 1,
+      "max_abs_b": 18,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/38-screen_cover_38_four_3.json",
+      "rows": 21,
+      "columns": 64,
+      "weighted_b": -14,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 1,
+      "max_abs_b": 30,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/38-screen_cover_38_iso5_1.json",
+      "rows": 54,
+      "columns": 839,
+      "weighted_b": -18,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 4,
+      "max_abs_b": 30,
+      "max_y": 2,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/38-screen_cover_38_iso6_dream_1.json",
+      "rows": 52,
+      "columns": 600,
+      "weighted_b": -30,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 4,
+      "max_abs_b": 36,
+      "max_y": 2,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/38-screen_cover_38_sat1.json",
+      "rows": 65,
+      "columns": 20,
+      "weighted_b": -27,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 1,
+      "max_abs_b": 18,
+      "max_y": 2,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/38-screen_cover_38_three_endpoint_cached.json",
+      "rows": 161,
+      "columns": 123,
+      "weighted_b": -2,
+      "minimum_weighted_column": 1,
+      "max_abs_A": 5,
+      "max_abs_b": 38,
+      "max_y": 2,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/38-screen_cover_38_three_high_1.json",
+      "rows": 57,
+      "columns": 42,
+      "weighted_b": -10,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 1,
+      "max_abs_b": 18,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/38-screen_cover_38_trace.json",
+      "rows": 49,
+      "columns": 20,
+      "weighted_b": -5,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 1,
+      "max_abs_b": 18,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    },
+    {
+      "file": "certificates/38-screen_cover_38_trace_oneside.json",
+      "rows": 49,
+      "columns": 20,
+      "weighted_b": -5,
+      "minimum_weighted_column": 0,
+      "max_abs_A": 1,
+      "max_abs_b": 18,
+      "max_y": 1,
+      "tamper": {
+        "multiplier": "negative multiplier",
+        "rhs": "nonnegative right-hand side",
+        "column": "negative weighted column",
+        "dimension": "row vectors"
+      }
+    }
+  ],
+  "positive": 43,
+  "negative_certificate_mutations": 172,
+  "boundaries": {
+    "weighted_column_minus_one": "negative weighted column",
+    "weighted_rhs_minus_one": {
+      "rows": 2,
+      "columns": 1,
+      "weighted_b": -1,
+      "minimum_weighted_column": 0
+    },
+    "boolean": "row vectors",
+    "ragged": "ragged matrix",
+    "decimal": "row vectors",
+    "tree": {
+      "certified_integer_leaves": 2
+    },
+    "tree_swapped_leaf": "negative weighted column",
+    "tree_dropped_leaf": "split fields"
+  },
+  "partition": {
+    "domains": 17,
+    "slices": 1290,
+    "indices": 385572,
+    "tamper": {
+      "missing": "k19/endpoint3 gap or overlap at 0",
+      "overlap": "k19/endpoint3 gap or overlap at 24",
+      "duplicate": "unit identity",
+      "overshoot": "slice bounds",
+      "missing_domain": "domain names"
+    }
+  },
+  "release_units": {
+    "matched_units": 6416,
+    "releases": {
+      "36": {
+        "planned": 4633,
+        "ledger_attempts": 4663,
+        "earlier_failures": 9
+      },
+      "38": {
+        "planned": 1783,
+        "ledger_attempts": 1783,
+        "earlier_failures": 0
+      }
+    }
+  },
+  "repaired_marginals": [
+    {
+      "raw": 18798,
+      "ok": true,
+      "exactRows": 13,
+      "retained": true
+    },
+    {
+      "raw": 1304,
+      "ok": true,
+      "exactRows": 14,
+      "retained": true
+    },
+    {
+      "raw": 77508,
+      "ok": true,
+      "exactRows": 13,
+      "retained": true
+    },
+    {
+      "raw": 12913,
+      "ok": true,
+      "exactRows": 14,
+      "retained": true
+    }
+  ],
+  "upper": [
+    {
+      "v": 36,
+      "blocks": 14,
+      "triples": 7140
+    },
+    {
+      "v": 38,
+      "blocks": 14,
+      "triples": 8436
+    }
+  ],
+  "five_pairs": {
+    "matrices": 7776,
+    "endpoint_flags": 248832,
+    "anchored": 6144,
+    "balanced": 0
+  }
+}

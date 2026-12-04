@@ -18,6 +18,14 @@ we obtain:
 
 All finite exclusions for $19 \le k \le 30$ are certified with **zero reliance on unverified archived logs**.
 
+## What's New in v1.1.0
+
+The trusted computing base (TCB) audit adds a Lean 4.19.0 proof of Farkas infeasibility, a standalone exact-integer Python checker, and live cross-checks for certificates, search partitions, replay receipts, numerical pruning, and cache regressions. `Farkas.infeasible` depends on the standard axioms `propext` and `Quot.sound`.
+
+The suite covers 83 JavaScript proof files across `cover36` (58) and `cover38` (25). It cross-validates the packed endpoint orbit encoding against an exact canonical orbit representation over all 408,420 generated endpoint configurations. The remaining audits are documented in [`cover40/PATCHES.md`](cover40/PATCHES.md) and [`audit-reports/k22-30.md`](audit-reports/k22-30.md).
+
+The Zenodo badge links to the v1.0.0 archive.
+
 ---
 
 ## Verification Summary (Node.js v26.13.1, BigInt Exact Certificates)
@@ -46,12 +54,14 @@ Note: `k22-to-30/` contains **7** standalone Node.js scripts covering the 9 para
 - `cover40/` — Repaired $k=21$ verifier (`cover40-proof/`), parallel coordinator (`run_full_k21.py`), complete 980-unit live ledger (`replay_ledger.jsonl`), 33-file cache & patch audit (`PATCHES.md`), and live summary (`SUMMARY.md`).
 - `k22-to-30/` — 7 standalone verified Node.js scripts covering $k=22\ldots 30$.
 - `audit-reports/` — Independent adversarial referee report (`REFEREE-REPORT.md`) that identified the original $k=19/20/21$ defects prior to repair, plus mathematical reconstructions (`k22-30.md`), odd-family proof (`odd-family.md`), and $k=22\ldots 30$ terminal counts (`phase3-counts.md`).
-- `smoke_test.py` — Standalone fast (~15 s) verification harness checking `SHA256SUMS.txt`, syntax of all 129 JS/CJS files, the 4 repaired $k=19$ cache-bug witnesses, the 78 synthetic $k=20$ BigInt Farkas tests, the repaired $k=21$ `non:7:0` & `sat5` branches, all 3 upper witnesses, and full live execution of `k22-to-30/verify_cover_56_58.js`.
+- `tcb_audit/` — Independent Farkas soundness proof, exact-integer checker, certificates, replay accounting, and numerical and combinatorial audit scripts and reports.
+- `REPRODUCE.md` — Clean-room instructions for the smoke test, standalone TCB audit, and full live replay.
+- `smoke_test.py` — Seven checks covering archive integrity, JavaScript syntax, live witness and regression checks, the $k=29,30$ verifier, and the standalone TCB checker.
 - `SHA256SUMS.txt` — SHA-256 checksums for every file in this release.
 
 ---
 
-## Quick Verification (< 20 seconds)
+## Quick Verification (about 20 seconds)
 
 Requirements: **Python 3.10+** and **Node.js 20+** (tested on Node.js `v26.13.1`).
 
@@ -59,12 +69,11 @@ Requirements: **Python 3.10+** and **Node.js 20+** (tested on Node.js `v26.13.1`
 python -B smoke_test.py
 ```
 
+Expect `ALL 7/7 RELEASE SMOKE TESTS PASSED.` See [`REPRODUCE.md`](REPRODUCE.md) for the standalone `tcb_audit/` commands.
+
 ## Full Live Reproduction
 
-- **k = 20 (`cover38`):** `cd cover38 && python -B run_full_k20.py --workers 12` (or serial `node cover38-proof/verify.js`)
-- **k = 21 (`cover40`):** `cd cover40 && python -B run_full_k21.py --workers 12` (or serial `node cover40-proof/verify.js`)
-- **k = 22..30:** run each `node k22-to-30/verify_cover_*.js`
-- **k = 19 (`cover36`):** inspect `cover36/replay_manifest.json` and `cover36/replay_ledger.jsonl` for every exact Node.js command across all 4,633 units. (Note: `cover36/run_full_k19.py` preserves the exact audited coordinator used during the 24-worker replay; its pre-dispatch regression hook `verify_cache_fixes.py` compares against the pre-repair archive if present, whereas `smoke_test.py` directly exercises all four repaired witness queries standalone.)
+See [`REPRODUCE.md`](REPRODUCE.md) for the commands and pass criteria for $k=19\ldots30$.
 
 ---
 

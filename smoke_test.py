@@ -7,6 +7,7 @@ Checks:
   4. k=20 (cover38): upper witness + 78 synthetic BigInt Farkas sign/cancellation tests + repaired CLI spot checks.
   5. k=21 (cover40): upper witness + sat5 + repaired non:7:0 inventory check (61 patterns, 59 retained, no crash).
   6. k=29..30: full live execution of k22-to-30/verify_cover_56_58.js.
+  7. Independent TCB certificate, partition, unit receipt, and integer split-tree checks.
 """
 import hashlib
 import json
@@ -51,7 +52,7 @@ def verify_sha256():
     for rel in actual_files:
         h = hashlib.sha256((ROOT / rel).read_bytes()).hexdigest()
         require(h == entries[rel], f"SHA-256 mismatch for {rel}")
-    print(f"[PASS] 1/6 SHA256SUMS.txt verified ({len(actual_files)} files)")
+    print(f"[PASS] 1/7 SHA256SUMS.txt verified ({len(actual_files)} files)")
 
 
 def verify_js_syntax():
@@ -61,7 +62,7 @@ def verify_js_syntax():
     for p in js_files:
         res = subprocess.run(["node", "--check", str(p)], capture_output=True, text=True)
         require(res.returncode == 0, f"Syntax check failed for {p}: {res.stderr}")
-    print(f"[PASS] 2/6 Node.js syntax check passed ({len(js_files)} JS/CJS files)")
+    print(f"[PASS] 2/7 Node.js syntax check passed ({len(js_files)} JS/CJS files)")
 
 
 def probe_k19_repaired(case):
@@ -134,7 +135,7 @@ def verify_k19():
     require("7140" in up.stdout, f"Unexpected k=19 upper witness output: {up.stdout}")
     for c in CASES_K19:
         probe_k19_repaired(c)
-    print("[PASS] 3/6 k=19 upper witness (7,140 triples) + 4/4 repaired cache-regression witnesses")
+    print("[PASS] 3/7 k=19 upper witness (7,140 triples) + 4/4 repaired cache-regression witnesses")
 
 
 def verify_k20():
@@ -156,7 +157,7 @@ def verify_k20():
     )
     for tag in ("PASS upper", "PASS audit", "PASS trace:4:7:1", "PASS non:5:10"):
         require(tag in cli.stdout, f"Missing {tag} in k=20 CLI output")
-    print("[PASS] 4/6 k=20 78 synthetic BigInt Farkas tests + upper/audit/trace/non spot checks")
+    print("[PASS] 4/7 k=20 78 synthetic BigInt Farkas tests + upper/audit/trace/non spot checks")
 
 
 def verify_k21():
@@ -181,7 +182,7 @@ def verify_k21():
     lines = [l for l in inv.stdout.splitlines() if l.strip()]
     header = json.loads(lines[0])
     require(header.get("total") == 61 and header.get("profiles") == 59, f"Unexpected non:7:0 inventory: {header}")
-    print("[PASS] 5/6 k=21 upper + sat5 + repaired non:7:0 inventory (61 patterns, 59 retained)")
+    print("[PASS] 5/7 k=21 upper + sat5 + repaired non:7:0 inventory (61 patterns, 59 retained)")
 
 
 def verify_k29_30():
@@ -192,7 +193,35 @@ def verify_k29_30():
         check=True,
     )
     require(run.returncode == 0, f"k=29..30 verifier failed: {run.stderr}")
-    print("[PASS] 6/6 k=29..30 full live verifier (verify_cover_56_58.js)")
+    print("[PASS] 6/7 k=29..30 full live verifier (verify_cover_56_58.js)")
+
+
+def verify_tcb_audit():
+    audit = ROOT / "tcb_audit"
+
+    def run(*args):
+        result = subprocess.run(
+            [sys.executable, "-B", "tiny_farkas_verifier.py", *args],
+            cwd=audit, capture_output=True, text=True,
+        )
+        require(result.returncode == 0, f"TCB verifier failed: {result.stderr}")
+        return [json.loads(line) for line in result.stdout.splitlines()]
+
+    certificates = sorted(p.relative_to(audit).as_posix()
+                          for p in (audit / "certificates").glob("*.json"))
+    require(len(certificates) == 43, f"Expected 43 TCB certificates, got {len(certificates)}")
+    results = run(*certificates)
+    require([result["file"] for result in results] == certificates
+            and all(result["weighted_b"] < 0 and result["minimum_weighted_column"] >= 0
+                    for result in results), "TCB certificate verification mismatch")
+    require(run("--partition", "partition_domains.json", "partition_manifest.json")
+            == [{"domains": 17, "slices": 1290, "indices": 385572}],
+            "TCB partition verification mismatch")
+    require(run("--units", "replay_plan.json", "replay_receipts.json")
+            == [{"matched_units": 6416}], "TCB unit receipt verification mismatch")
+    tree, = run("--tree", "example_integer_tree.json")
+    require(tree["certified_integer_leaves"] == 2, "TCB integer split-tree verification mismatch")
+    print("[PASS] 7/7 TCB audit (43 certificates, 17 domains, 6,416 receipts, 2 integer leaves)")
 
 
 def main():
@@ -204,7 +233,8 @@ def main():
     verify_k20()
     verify_k21()
     verify_k29_30()
-    print("\nALL 6/6 RELEASE SMOKE TESTS PASSED.")
+    verify_tcb_audit()
+    print("\nALL 7/7 RELEASE SMOKE TESTS PASSED.")
 
 
 if __name__ == "__main__":
